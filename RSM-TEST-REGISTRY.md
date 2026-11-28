@@ -67,3 +67,7 @@ Evidence: 2337748.
 ## 2026-11-28 | Hardcover artifact verification and Full Launch evidence
 
 - The existing Full Launch synthetic project has an accepted EPUB release and no released print package. Accepted print releases belong to other projects. The staged hardcover verifier passed a synthetic full-wrap PDF with a synthetic guide and rejected a substituted interior, a guide used as artwork, and a cropped cover.
+
+## 2026-11-28 | Full Launch signed dual-format QA
+
+- Isolated QA accepted the new signed dual-format print profile and kept the synthetic project in Onboarding with no final installment or proof approvals. An ambiguous agreement and a replacement without a signed format record both denied print eligibility and payment eligibility in rolled-back checks. Positive release and stale-deliverable cases remain unverified. Private implementation: a621148.
