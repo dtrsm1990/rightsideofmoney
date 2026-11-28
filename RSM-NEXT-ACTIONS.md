@@ -96,3 +96,7 @@ Evidence: 2337748.
 ## 2026-11-28 | Full Launch completion QA
 
 - Run the reusable worker in a trusted isolated runtime with the pinned Java validator and a server-side QA identity. Use a fresh project to prove both format releases and positive completion. Complete Kindle visual acceptance and worker rollback before retiring the fixture registrar.
+
+## 2026-11-28 | Hardcover artifact verification and Full Launch evidence
+
+- Complete a real print release on the same isolated Full Launch project before checking positive completion. The staged EPUB worker requires a trusted private Node.js and Java runtime with an injected QA identity. Obtain an actual KDP template and finish visual cover review and dashboard integration. Add annotated synthetic screenshots to the draft manuals.
