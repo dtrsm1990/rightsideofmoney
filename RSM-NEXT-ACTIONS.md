@@ -104,3 +104,7 @@ Evidence: 2337748.
 ## 2026-11-28 | Full Launch cross-format integration
 
 - Give Full Launch an explicitly supported signed print scope and let both exact-proof release paths use one verified agreement-level final installment. Keep the accepted EPUB-only fixture. Run positive completion with a fresh dual-format synthetic agreement after these dependencies are resolved. Private evidence: 24a0432.
+
+## 2026-11-28 | Full Launch signed dual-format QA
+
+- The signed dual-format migration and fresh synthetic agreement are in QA. Continue the new fixture through authenticated manuscript approval and print production. Run EPUB generation when the trusted QA validator runtime is available, then test each proof gate and exact artifact release before checking automatic completion. Private implementation: a621148.
