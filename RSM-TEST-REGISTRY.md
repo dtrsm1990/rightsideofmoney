@@ -63,3 +63,7 @@ Evidence: 2337748.
 ## 2026-11-28 | Full Launch completion QA
 
 - An authenticated unrelated synthetic author received no bytes from the actual private EPUB object. An attempted early Full Launch completion left the synthetic project in Production. The QA database trigger rollback restored both triggers. Positive package completion and hosted worker acceptance remain unverified.
+
+## 2026-11-28 | Hardcover artifact verification and Full Launch evidence
+
+- The existing Full Launch synthetic project has an accepted EPUB release and no released print package. Accepted print releases belong to other projects. The staged hardcover verifier passed a synthetic full-wrap PDF with a synthetic guide and rejected a substituted interior, a guide used as artwork, and a cropped cover.
