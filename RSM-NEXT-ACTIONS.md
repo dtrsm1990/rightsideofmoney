@@ -100,3 +100,7 @@ Evidence: 2337748.
 ## 2026-11-28 | Hardcover artifact verification and Full Launch evidence
 
 - Complete a real print release on the same isolated Full Launch project before checking positive completion. The staged EPUB worker requires a trusted private Node.js and Java runtime with an injected QA identity. Obtain an actual KDP template and finish visual cover review and dashboard integration. Add annotated synthetic screenshots to the draft manuals.
+
+## 2026-11-28 | Full Launch cross-format integration
+
+- Give Full Launch an explicitly supported signed print scope and let both exact-proof release paths use one verified agreement-level final installment. Keep the accepted EPUB-only fixture. Run positive completion with a fresh dual-format synthetic agreement after these dependencies are resolved. Private evidence: 24a0432.
