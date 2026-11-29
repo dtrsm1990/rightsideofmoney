@@ -71,3 +71,7 @@ Evidence: 2337748.
 ## 2026-11-28 | Full Launch signed dual-format QA
 
 - Isolated QA accepted the new signed dual-format print profile and kept the synthetic project in Onboarding with no final installment or proof approvals. An ambiguous agreement and a replacement without a signed format record both denied print eligibility and payment eligibility in rolled-back checks. Positive release and stale-deliverable cases remain unverified. Private implementation: a621148.
+
+## 2026-11-28 | Full Launch manuscript acceptance
+
+- Authenticated QA administrator approved and released the synthetic manuscript and editorial report. The assigned author approved Version 1 through the Author Dashboard. The project advanced automatically to Production, and the print source guard returned Version 1. No print proof was registered by the attempted worker invocation. Dual-format delivery, separate negative cases and completion remain open.
