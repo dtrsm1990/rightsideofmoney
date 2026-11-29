@@ -108,3 +108,7 @@ Evidence: 2337748.
 ## 2026-11-28 | Full Launch signed dual-format QA
 
 - The signed dual-format migration and fresh synthetic agreement are in QA. Continue the new fixture through authenticated manuscript approval and print production. Run EPUB generation when the trusted QA validator runtime is available, then test each proof gate and exact artifact release before checking automatic completion. Private implementation: a621148.
+
+## 2026-11-28 | Full Launch manuscript acceptance
+
+- Resume the synthetic Full Launch project in Production with manuscript Version 1 approved. Diagnose the isolated print worker response on its approved QA origin and verify the generated proof before proceeding. The EPUB worker still requires the trusted private validator runtime. Do not use the accepted EPUB-only artifact on the new project.
