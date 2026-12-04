@@ -108,7 +108,7 @@
 #workspace>section:nth-of-type(19){order:21}
 #workspace>section:nth-of-type(21){order:22}
 </style><link rel="stylesheet" href="./admin-dashboard.css">
-<style id="rsmCommandPortalStyles">#rsmCommandNav{border:1px solid #a88446;background:linear-gradient(120deg,#19191b,#292219);margin-bottom:20px}.rsm-portal-buttons{display:flex;gap:12px;flex-wrap:wrap}.rsm-portal-buttons button{min-width:180px;padding:13px 22px;border:1px solid #a88446;background:#202024;color:#f8e2b1;font-size:15px;font-weight:700}.rsm-portal-buttons button[aria-selected="true"]{background:#d6ae5a;color:#151515;box-shadow:0 0 0 1px #d6ae5a}.rsm-portal-buttons button:focus-visible{outline:3px solid #fff;outline-offset:3px}#rsmPublishingPortal[hidden],#rsmCoursesPortal[hidden]{display:none!important}#workspace[data-rsm-portal="courses"]>:not(#rsmCommandNav):not(#rsmCoursesPortal){display:none!important}@media(max-width:600px){.rsm-portal-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}.rsm-portal-buttons button{min-width:0;padding:12px 9px;font-size:13px}}</style>
+<style id="rsmCommandPortalStyles">#rsmCommandNav{position:sticky;top:0;z-index:500;border:1px solid #a88446;background:#19191b;margin:0 0 20px;padding:14px 18px;box-shadow:0 8px 22px rgba(0,0,0,.4)}#rsmCommandNav[hidden]{display:none!important}#rsmCommandNav>h2,#rsmCommandNav>p.muted{display:none}#rsmCommandNav>.eyebrow{margin:0 0 8px}.rsm-portal-buttons{display:flex;gap:12px;flex-wrap:wrap}.rsm-portal-buttons button{min-width:180px;padding:13px 22px;border:1px solid #a88446;background:#202024;color:#f8e2b1;font-size:15px;font-weight:700}.rsm-portal-buttons button[aria-selected="true"]{background:#d6ae5a;color:#151515;box-shadow:0 0 0 1px #d6ae5a}.rsm-portal-buttons button:focus-visible{outline:3px solid #fff;outline-offset:3px}#rsmPublishingPortal[hidden],#rsmCoursesPortal[hidden]{display:none!important}#workspace[data-rsm-portal="courses"]>:not(#rsmCommandNav):not(#rsmCoursesPortal){display:none!important}@media(max-width:600px){.rsm-portal-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}.rsm-portal-buttons button{min-width:0;padding:12px 9px;font-size:13px}}</style>
 </head><body>
 <header class="rsm-command-header"><div class="rsm-command-brand"><img src="../rsm-logo.png" width="48" height="48" alt=""><div><div class="eyebrow">Right Side of Money</div><h1>RSM Command Center</h1></div></div><div class="rsm-command-session"><span id="who" class="muted">Not signed in</span> <button id="signout" class="secondary hidden">Sign out</button></div></header>
 <main>
@@ -2496,11 +2496,15 @@ get('rsmCoursePurchaseForm').addEventListener('submit',async function(e){e.preve
  function init(){
   const root=document.getElementById('workspace'),nav=document.getElementById('rsmCommandNav'),course=document.getElementById('rsmCourseEnrollment');
   if(!root||!nav||!course||document.getElementById('rsmPublishingPortal'))return;
+  // Keep portal navigation outside the publishing workflow so its layout cannot move it.
+  root.parentNode.insertBefore(nav,root.parentNode.firstChild);
+  const syncNav=()=>{nav.hidden=root.hidden||root.classList.contains('hidden');};
+  syncNav();new MutationObserver(syncNav).observe(root,{attributes:true,attributeFilter:['class','hidden']});
   const publishing=document.createElement('div');publishing.id='rsmPublishingPortal';publishing.setAttribute('role','tabpanel');publishing.setAttribute('aria-labelledby','rsmPortalPublishing');
   const courses=document.createElement('div');courses.id='rsmCoursesPortal';courses.setAttribute('role','tabpanel');courses.setAttribute('aria-labelledby','rsmPortalCourses');
   courses.append(course);
   Array.from(root.childNodes).forEach(node=>{if(node!==nav)publishing.append(node);});
-  root.append(nav,publishing,courses);
+  root.append(publishing,courses);
   const portals={publishing:{node:publishing,button:document.getElementById('rsmPortalPublishing')},courses:{node:courses,button:document.getElementById('rsmPortalCourses')}};
   function select(name,bookmark){
    if(!portals[name])name='publishing';root.dataset.rsmPortal=name;
