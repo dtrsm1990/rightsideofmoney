@@ -75,3 +75,7 @@ Evidence: 2337748.
 ## 2026-11-28 | Full Launch manuscript acceptance
 
 - Authenticated QA administrator approved and released the synthetic manuscript and editorial report. The assigned author approved Version 1 through the Author Dashboard. The project advanced automatically to Production, and the print source guard returned Version 1. No print proof was registered by the attempted worker invocation. Dual-format delivery, separate negative cases and completion remain open.
+
+## 2026-12-16 | Private draft download regression
+
+- Reproduced in the authenticated administrator dashboard on a completed editorial run. The existing DOCX was present in private storage. The browser's overescaped extension check rejected the valid path before requesting the file. Commit `cc0f72e` corrects the check while keeping administrator authentication and private storage. Production browser acceptance requires the hosting deployment and an authenticated download.
