@@ -30,3 +30,7 @@
 ## 2026-11-28 | Full Launch completion QA
 
 - Full Launch project completion in isolated QA requires both the approved, delivered EPUB and the approved, paid print delivery. Keep the fixture registrar until the hosted worker passes.
+
+## 2026-12-16 | Paperback interior layout requirements
+
+- Place copyright near the top of a dedicated page. Start contents, foreword, chapters, and named back matter on their own pages. Keep the foreword closing paragraph, signature, and credentials together and use the supplied rank and retirement designation. Apply bold to subsection headings and keep each heading with the following text. Generate contents page numbers from the rendered proof. Keep corrections in the existing private review workflow.
