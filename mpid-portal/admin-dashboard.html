@@ -2176,7 +2176,14 @@ async function rsmRefreshEditing(){
  $('rsmQueueAuto').disabled=!pid;
  if(!pid){$('rsmEditingStatus').textContent='Select a project first.';return;}
  await requireAdmin();
- const {data,error}=await sb.from('rsm_manuscript_edit_runs').select('id,status,source_filename,output_storage_path,report_storage_path,error_message,qa_status,qa_flags,completed_segments,total_segments,created_at').eq('project_id',pid).order('created_at',{ascending:false}).limit(25);
+ const {data:source,error:sourceError}=await sb.from('mpid_documents').select('id')
+  .eq('project_id',pid).eq('document_type','assembled_manuscript').is('archived_at',null)
+  .order('version',{ascending:false}).order('created_at',{ascending:false}).limit(1).maybeSingle();
+ if(sourceError)throw sourceError;
+ if(pid!==$('selectedProject').value)return;
+ if(!source){holder.textContent='No active working manuscript is registered for this project.';return;}
+ const {data,error}=await sb.from('rsm_manuscript_edit_runs').select('id,status,source_filename,output_storage_path,report_storage_path,error_message,qa_status,qa_flags,completed_segments,total_segments,created_at').eq('project_id',pid).eq('source_document_id',source.id).order('created_at',{ascending:false}).limit(25);
+ if(pid!==$('selectedProject').value)return;
  if(error)throw error;
  const activeRun=(data||[]).find(r=>r.status==='processing');
  if(activeRun){
@@ -2196,7 +2203,7 @@ async function rsmRefreshEditing(){
  }
  $('rsmQueueAuto').disabled=false;
  $('rsmQueueStart').disabled=!!activeRun;
- if(!data?.length){holder.textContent='No editing run recorded yet. Use Process Private Manuscript. If you already attempted it, check the processing status message above for the failure reason.';return;}
+ if(!data?.length){holder.textContent='No editing run is recorded for the current working manuscript.';return;}
  for(const item of data){
   const box=document.createElement('div');box.style.cssText='border-top:1px solid #50483b;padding:12px 0';
   const line=document.createElement('p');line.textContent=new Date(item.created_at).toLocaleString()+' | '+item.status+' | '+item.source_filename;box.append(line);
@@ -2304,14 +2311,15 @@ $('rsmQueueAuto').onclick=async()=>{
   await requireAdmin();
   const projectId=$('selectedProject').value;
   if(!projectId)throw Error('Select a project first.');
-  const {data:runs,error:loadError}=await sb.from('rsm_manuscript_edit_runs').select('id,status,completed_segments,total_segments').eq('project_id',projectId).eq('status','processing').order('created_at',{ascending:false}).limit(5);
+  const loaded=await rsmLoadProcessingChoices();
+  if(!loaded)throw Error('The current project needs an approved application and an active working manuscript.');
+  const workingSourceId=$('processingManuscript').value;
+  const {data:runs,error:loadError}=await sb.from('rsm_manuscript_edit_runs').select('id,status,completed_segments,total_segments').eq('project_id',projectId).eq('source_document_id',workingSourceId).eq('status','processing').order('created_at',{ascending:false}).limit(5);
   if(loadError)throw loadError;
   if(!runs?.length){
-   const loaded=await rsmLoadProcessingChoices();
-   if(!loaded)throw Error('Approved application or original manuscript is not linked to this project.');
    if(!confirm('Create and process a PRIVATE manuscript draft? Processing uses paid OpenAI API credits. The original remains unchanged and nothing is sent to the author.'))return;
    rsmAutoActive=true;rsmAutoStop=false;button.disabled=true;stop.disabled=false;
-   const {data:started,error:startError}=await sb.functions.invoke('rsm-manuscript-queue',{body:{action:'start',project_id:projectId,application_id:$('processingApplication').value,source_document_id:$('processingManuscript').value}});
+   const {data:started,error:startError}=await sb.functions.invoke('rsm-manuscript-queue',{body:{action:'start',project_id:projectId,application_id:$('processingApplication').value,source_document_id:workingSourceId}});
    if(startError||!started?.ok){let detail=started?.error||startError?.message||'Could not start private draft';try{if(startError?.context instanceof Response){const payload=await startError.context.clone().json();detail=payload?.error||payload?.message||detail;}}catch(_ignored){}throw Error('Private draft start failed: '+detail);}
    runId=started.run_id;
   }
