@@ -619,7 +619,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const cleanupStyle=document.createElement('style');
   cleanupStyle.textContent=`
   #rsmProjectRecordPanel #details{grid-template-columns:minmax(0,1fr)!important}
-  #rsmProjectRecordPanel #details>.rsm-record-column:not(:nth-child(2)){display:none!important}
+  #rsmProjectRecordPanel #details>.rsm-record-column:not(:nth-child(2)):not(:has(button[data-document-id])){display:none!important}
   #rsmProjectRecordPanel #details>.rsm-record-column:nth-child(2){grid-column:1/-1;max-width:none}
   #rsmProjectRecordPanel .rsm-record-header p{max-width:760px}
   #rsmProjectRecordPanel #details>.rsm-record-column .item{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
