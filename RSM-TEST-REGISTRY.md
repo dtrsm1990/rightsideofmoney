@@ -91,3 +91,7 @@ Evidence: 2337748.
 ## 2026-12-17 | Glossary typography preflight
 
 - A flattened glossary entry joined two terms into one body paragraph. Restored separate entries and verified every expected glossary label is bold exactly once in the rendered PDF, across page boundaries. All 13 contents destinations and the exact private administrator download were also verified. Carry the glossary boundary and font checks into automated print regression coverage.
+
+## 2026-12-17 | Nonfiction source and print review checks
+
+- Verified a privately staged 41-page paperback review PDF through the existing administrator download, with matching file digest. Checked inline references to government guidance and dated data against the bibliography, verified 13 contents destinations and 16 bold glossary labels, and checked trim and text bounds. Publication, KDP Print Previewer acceptance, and award submission are separate milestones.
