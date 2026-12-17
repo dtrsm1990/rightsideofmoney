@@ -2230,7 +2230,7 @@ async function rsmRefreshEditing(){
       const result=await response.json();
       if(!response.ok||!result.ok||!result.docx_path)throw new Error(result.error||'Formatted audit not available');
       targetPath=result.docx_path;
-     }else if(!/\\.docx$|\\.pdf$/i.test(targetPath)){
+     }else if(!/\.(?:docx|pdf)$/i.test(targetPath)){
       throw new Error('The edited draft is not in DOCX/PDF format. Use the private manuscript processing workflow.');
      }
      const {data:file,error:e}=await sb.storage.from('mpid-manuscripts').download(targetPath);
