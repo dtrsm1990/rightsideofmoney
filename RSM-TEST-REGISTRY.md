@@ -87,3 +87,7 @@ Evidence: 2337748.
 ## 2026-12-16 | Paperback layout correction and private download
 
 - Verified an administrator-only download from the existing Section 4 review list matched the revised 39-page 6 × 9 PDF byte for byte. All 13 contents references resolved to their rendered headings. Checked copyright placement, foreword closing and signature grouping, and bold subsection styling. The proof remains pending administrator review. KDP Print Previewer acceptance is unverified.
+
+## 2026-12-17 | Glossary typography preflight
+
+- A flattened glossary entry joined two terms into one body paragraph. Restored separate entries and verified every expected glossary label is bold exactly once in the rendered PDF, across page boundaries. All 13 contents destinations and the exact private administrator download were also verified. Carry the glossary boundary and font checks into automated print regression coverage.
