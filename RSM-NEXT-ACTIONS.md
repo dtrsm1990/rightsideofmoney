@@ -112,3 +112,7 @@ Evidence: 2337748.
 ## 2026-11-28 | Full Launch manuscript acceptance
 
 - Resume the synthetic Full Launch project in Production with manuscript Version 1 approved. Diagnose the isolated print worker response on its approved QA origin and verify the generated proof before proceeding. The EPUB worker still requires the trusted private validator runtime. Do not use the accepted EPUB-only artifact on the new project.
+
+## 2026-12-16 | Automate paperback layout checks
+
+- Apply the paperback layout requirements in the decision log to the automated print renderer and regression checks. Require rendered pagination and heading/section layout verification before promoting an interior to final proof review. The verified private revision was prepared separately and does not establish automated renderer acceptance.
