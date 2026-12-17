@@ -79,3 +79,7 @@ Evidence: 2337748.
 ## 2026-12-16 | Private draft download regression
 
 - Reproduced in the authenticated administrator dashboard on a completed editorial run. The existing DOCX was present in private storage. The browser's overescaped extension check rejected the valid path before requesting the file. Commit `cc0f72e` corrects the check while keeping administrator authentication and private storage. Production browser acceptance requires the hosting deployment and an authenticated download.
+
+## 2026-12-16 | Private Word draft reflow
+
+- Completed editorial segments can be reflowed for an administrator download without starting another paid editorial run. Word review styling uses left-aligned body text and excludes tabbed contents entries from chapter page breaks. Original artifacts and report generation are preserved. Dashboard commit `04089f2`; the authenticated production download and print pagination remain unverified.
