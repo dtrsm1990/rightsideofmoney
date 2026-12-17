@@ -83,3 +83,7 @@ Evidence: 2337748.
 ## 2026-12-16 | Private Word draft reflow
 
 - Completed editorial segments can be reflowed for an administrator download without starting another paid editorial run. Word review styling uses left-aligned body text and excludes tabbed contents entries from chapter page breaks. Original artifacts and report generation are preserved. Dashboard commit `04089f2`; the authenticated production download and print pagination remain unverified.
+
+## 2026-12-16 | Paperback layout correction and private download
+
+- Verified an administrator-only download from the existing Section 4 review list matched the revised 39-page 6 × 9 PDF byte for byte. All 13 contents references resolved to their rendered headings. Checked copyright placement, foreword closing and signature grouping, and bold subsection styling. The proof remains pending administrator review. KDP Print Previewer acceptance is unverified.
