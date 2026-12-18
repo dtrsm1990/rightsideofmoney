@@ -34,3 +34,10 @@
 ## 2026-12-16 | Paperback interior layout requirements
 
 - Place copyright near the top of a dedicated page. Start contents, foreword, chapters, and named back matter on their own pages. Keep the foreword closing paragraph, signature, and credentials together and use the supplied rank and retirement designation. Apply bold to subsection headings and keep each heading with the following text. Generate contents page numbers from the rendered proof. Keep corrections in the existing private review workflow.
+
+## 2026-12-18 | Standing editorial and print-proof standards
+
+- Apply these defaults to every author and submission. Before administrator review, reconcile all accepted author edits against the exact source version and review the proof for accuracy, author voice, structure, clarity, and print presentation. Flag unresolved factual claims or author decisions for review.
+- Apply a consistent font, weight, point size, alignment, spacing, and capitalization at each heading level. Use title case and consistent body-margin alignment for subsections. List chapters and named front and back matter in the contents. Include subsection entries only when a deliberate book-wide contents design calls for them.
+- Place superscript callouts by cited prose and short footnotes at the bottom of the same page. Place table and chart source notes directly beneath the relevant display. Keep full references in the back matter. Verify every callout resolves, every data period is correct, and every source note stays with its table or chart.
+- Check the entire rendered PDF after content or layout changes, including contents destinations, page numbers, headings, margins, tables, glossary labels, and foreword signature placement. Resolve layout defects before requesting administrator approval. Use the existing private review workflow.
