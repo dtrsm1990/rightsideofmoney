@@ -120,3 +120,7 @@ Evidence: 2337748.
 ## 2026-12-18 | Paperback cover generation
 
 - Connect the tested full-wrap paperback generator to the existing private cover intake and exact print-proof binding. Verify with isolated QA before deployment. Keep the source file and generated PDF separately. Check artwork safe zones, image resolution, and barcode placement before promoting a cover to final review.
+
+## 2026-12-18 | Enforce standing editorial standards in the portal
+
+- Use the standing editorial and print-proof standards in the decision log as the review checklist now. Add heading hierarchy, contents depth, citation placement and linkage, and whole-proof pagination checks to the automated renderer and existing editorial QA stage. Verify on an isolated manuscript before enabling a release gate. The policy is recorded. Automated enforcement is pending.
