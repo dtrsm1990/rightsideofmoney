@@ -1917,7 +1917,7 @@ if(d.status==='pending_review'&&d.file_name==='RSM_TEST_editorial_QA_report.txt'
  if(!checks.length)results.textContent='No QA evidence is recorded for this proof.';
  for(const check of checks){const line=document.createElement('p');line.className='note';line.textContent=check.check_name+' · '+check.result+(check.evidence?' · '+check.evidence:'');results.append(line);}
  row.append(results);
-});if(/\.pdf$/i.test(d.file_name)&&['cover','proof'].includes(d.document_type))add('Preview PDF and Check Dimensions',async()=>{const blob=await getFile();await rsmPreviewPdf(pid,blob,d.file_name,row);});add('Download for Review',async()=>{const b=await getFile(),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=d.file_name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);});if(d.status==='pending_review'&&d.document_type!=='author_revision_summary'&&!heldDrafts.has(d.storage_path))add('Approve',async()=>{if(!confirm('Approve this exact file? It remains private.'))return;const {data:r,error:e}=await sb.from('mpid_editorial_deliverables').update({status:'approved',approved_at:new Date().toISOString()}).eq('id',d.id).eq('project_id',pid).eq('status','pending_review').select('id');if(e)throw e;if(!r?.length)throw Error('Approval not confirmed.');stageMsg('Approved; still private.');await stageLoad();});if(d.status==='approved'&&d.document_type!=='author_revision_summary'&&(!candidateEnabled||d.document_type!=='proof'||visible.some(c=>c.document_type==='cover'&&c.status==='approved'&&c.production_proof_id===d.id)))add('Release to Author',async()=>{if(!confirm('Release '+d.file_name+' to the selected author?'))return;const {data:r,error:e}=await sb.from('mpid_editorial_deliverables').select('*').eq('id',d.id).eq('project_id',pid).single();if(e)throw e;if(r.status!=='approved')throw Error('File is not approved.');const path='projects/'+pid+'/editorial-'+d.id+'-'+d.file_name.replace(/[^a-zA-Z0-9._-]/g,'_');const b=await getFile();const {data:prior,error:priorError}=await sb.storage.from('mpid-manuscripts').download(path);if(priorError){const {error:up}=await sb.storage.from('mpid-manuscripts').upload(path,b,{upsert:false});if(up)throw Error('Release upload failed. Retry or reconcile storage: '+err(up));}else{const hash=async x=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await x.arrayBuffer()))).join(',');if(await hash(prior)!==await hash(b))throw Error('Existing release file differs from approved file. Stop and reconcile.');}const {data:docId,error:se}=await sb.rpc('mpid_finalize_editorial_release',{p_deliverable:d.id});if(se||!docId)throw Error('Release finalization failed. Retry safely: '+err(se));stageMsg('Released to author portal. Email notification queued; delivery not yet confirmed.');await refresh();await stageLoad();});appendVersion(d,row);}const finalHost=$('rsmFinalDeliverables');if(finalHost){
+});if(/\.pdf$/i.test(d.file_name)&&['cover','proof'].includes(d.document_type))add('Preview PDF and Check Dimensions',async()=>{const blob=await getFile();await rsmPreviewPdf(pid,blob,d.file_name,row,d.document_type==='cover'?candidateEnabled:null);});add('Download for Review',async()=>{const b=await getFile(),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=d.file_name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);});if(d.status==='pending_review'&&d.document_type!=='author_revision_summary'&&!heldDrafts.has(d.storage_path))add('Approve',async()=>{if(!confirm('Approve this exact file? It remains private.'))return;const {data:r,error:e}=await sb.from('mpid_editorial_deliverables').update({status:'approved',approved_at:new Date().toISOString()}).eq('id',d.id).eq('project_id',pid).eq('status','pending_review').select('id');if(e)throw e;if(!r?.length)throw Error('Approval not confirmed.');stageMsg('Approved; still private.');await stageLoad();});if(d.status==='approved'&&d.document_type!=='author_revision_summary'&&(!candidateEnabled||d.document_type!=='proof'||visible.some(c=>c.document_type==='cover'&&c.status==='approved'&&c.production_proof_id===d.id)))add('Release to Author',async()=>{if(!confirm('Release '+d.file_name+' to the selected author?'))return;const {data:r,error:e}=await sb.from('mpid_editorial_deliverables').select('*').eq('id',d.id).eq('project_id',pid).single();if(e)throw e;if(r.status!=='approved')throw Error('File is not approved.');const path='projects/'+pid+'/editorial-'+d.id+'-'+d.file_name.replace(/[^a-zA-Z0-9._-]/g,'_');const b=await getFile();const {data:prior,error:priorError}=await sb.storage.from('mpid-manuscripts').download(path);if(priorError){const {error:up}=await sb.storage.from('mpid-manuscripts').upload(path,b,{upsert:false});if(up)throw Error('Release upload failed. Retry or reconcile storage: '+err(up));}else{const hash=async x=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await x.arrayBuffer()))).join(',');if(await hash(prior)!==await hash(b))throw Error('Existing release file differs from approved file. Stop and reconcile.');}const {data:docId,error:se}=await sb.rpc('mpid_finalize_editorial_release',{p_deliverable:d.id});if(se||!docId)throw Error('Release finalization failed. Retry safely: '+err(se));stageMsg('Released to author portal. Email notification queued; delivery not yet confirmed.');await refresh();await stageLoad();});appendVersion(d,row);}const finalHost=$('rsmFinalDeliverables');if(finalHost){
  const archive=visible.find(d=>d.document_type==='final_delivery'&&current.has(d.id)&&d.status!=='released');
  const released=visible.find(d=>d.document_type==='final_delivery'&&current.has(d.id)&&d.status==='released');
  const note=document.createElement('p');note.className='note';
@@ -1942,7 +1942,7 @@ async function rsmReadPdf(blob){
  const {PDFDocument}=await import('https://esm.sh/pdf-lib@1.17.1');
  return PDFDocument.load(bytes,{updateMetadata:false});
 }
-async function rsmPreviewPdf(pid,blob,name,row){
+async function rsmPreviewPdf(pid,blob,name,row,coverProfile=null){
  const pdf=await rsmReadPdf(blob);
  if(pid!==$('selectedProject').value||!row.isConnected)return;
  rsmClearPdfPreview();
@@ -1955,6 +1955,29 @@ async function rsmPreviewPdf(pid,blob,name,row){
  });
  note.textContent=pdf.getPageCount()+' page(s) · '+Array.from(dimensions,([size,page])=>size+' (first seen on page '+page+')').join(' · ')+'. Inspect chapter openings, pagination, tables, clipping and cover placement in the preview. PDF dimensions alone do not establish print acceptance.';
  row.append(note);
+ if(coverProfile!==null){
+  const result=document.createElement('p');
+  result.setAttribute('role','status');
+  result.className='message';
+  row.append(result);
+  if(pdf.getPageCount()!==1){
+   result.classList.add('error');
+   result.textContent='Cover check failed. The paperback wrap must be a single PDF page.';
+  }else if(!coverProfile){
+   result.textContent='Spine check pending. This project does not have the supported print proof workflow enabled.';
+  }else{
+   result.textContent='Checking cover size against the current print proof…';
+   void rsmCandidateCoverBinding(pid,blob).then(()=>{
+    result.classList.add('success');
+    result.textContent='Cover size passed for the current print proof. Artwork placement, resolution and KDP Print Previewer acceptance remain unverified.';
+   }).catch(error=>{
+    const detail=err(error);
+    const failed=detail.startsWith('Upload a full-wrap');
+    if(failed)result.classList.add('error');
+    result.textContent=(failed?'Cover size check failed. ':'Spine check pending. ')+detail;
+   });
+  }
+ }
  rsmPreviewUrl=URL.createObjectURL(new Blob([blob],{type:'application/pdf'}));
  rsmPreviewFrame=document.createElement('iframe');rsmPreviewFrame.className='rsm-private-preview';
  rsmPreviewFrame.title='Private PDF preview: '+name;rsmPreviewFrame.src=rsmPreviewUrl;
@@ -2031,10 +2054,11 @@ async function rsmCandidateCoverBinding(pid,file){
  const {data:proof,error:downloadError}=await sb.storage.from('mpid-editorial-staging').download(data.storage_path);
  if(downloadError)throw downloadError;
  const [cover,interior]=await Promise.all([rsmReadPdf(file),rsmReadPdf(proof)]);
- const expectedWidth=(12.25+interior.getPageCount()*0.002252)*72;
+ const printPages=Math.ceil(interior.getPageCount()/2)*2;
+ const expectedWidth=(12.25+printPages*0.002252)*72;
  const box=cover.getPage(0).getSize();
  if(cover.getPageCount()!==1||Math.abs(box.width-expectedWidth)>1||Math.abs(box.height-9.25*72)>1)
-   throw Error('Upload a full-wrap 6 × 9 white-paper cover sized for the current '+interior.getPageCount()+'-page proof, including bleed and spine.');
+   throw Error('Upload a full-wrap 6 × 9 white-paper cover sized for the current '+interior.getPageCount()+'-page proof, including bleed and spine. Expected '+(expectedWidth/72).toFixed(3)+' × 9.250 in for '+printPages+' print pages.');
  return {production_proof_id:data.id};
 }
 async function rsmCandidateStudio(pid,deliverables,enabled){
