@@ -99,3 +99,7 @@ Evidence: 2337748.
 ## 2026-12-18 | Cover preview geometry verdict
 
 - Dashboard commit `95f8033` adds a single-page PDF check and reports pass, fail, or pending in the existing private preview. The supported paperback path uses its current print proof and rounds the interior page count up to an even count for spine calculations. Script syntax and synthetic matching and mismatched widths passed. Production browser acceptance, artwork inspection, and automated wrap correction remain open.
+
+## 2026-12-18 | Paperback cover generation
+
+- A synthetic full-wrap cover was rebuilt against a 41-page PDF treated as 42 print pages. Both artwork panels remained at original scale. A changed spine containing visible artwork was rejected. Exact-dimension output was stable on a repeat run. Dashboard integration and KDP acceptance are unverified.
