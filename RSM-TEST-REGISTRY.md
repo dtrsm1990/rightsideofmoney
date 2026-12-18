@@ -95,3 +95,7 @@ Evidence: 2337748.
 ## 2026-12-17 | Nonfiction source and print review checks
 
 - Verified a privately staged 41-page paperback review PDF through the existing administrator download, with matching file digest. Checked inline references to government guidance and dated data against the bibliography, verified 13 contents destinations and 16 bold glossary labels, and checked trim and text bounds. Publication, KDP Print Previewer acceptance, and award submission are separate milestones.
+
+## 2026-12-18 | Cover preview geometry verdict
+
+- Dashboard commit `95f8033` adds a single-page PDF check and reports pass, fail, or pending in the existing private preview. The supported paperback path uses its current print proof and rounds the interior page count up to an even count for spine calculations. Script syntax and synthetic matching and mismatched widths passed. Production browser acceptance, artwork inspection, and automated wrap correction remain open.
