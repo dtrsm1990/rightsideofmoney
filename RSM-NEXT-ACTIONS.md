@@ -116,3 +116,7 @@ Evidence: 2337748.
 ## 2026-12-16 | Automate paperback layout checks
 
 - Apply the paperback layout requirements in the decision log to the automated print renderer and regression checks. Require rendered pagination and heading/section layout verification before promoting an interior to final proof review. The verified private revision was prepared separately and does not establish automated renderer acceptance.
+
+## 2026-12-18 | Paperback cover generation
+
+- Connect the tested full-wrap paperback generator to the existing private cover intake and exact print-proof binding. Verify with isolated QA before deployment. Keep the source file and generated PDF separately. Check artwork safe zones, image resolution, and barcode placement before promoting a cover to final review.
