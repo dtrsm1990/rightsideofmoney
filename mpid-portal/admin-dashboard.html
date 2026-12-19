@@ -1535,10 +1535,9 @@ function renderDetails(){
    if(!doc.storage_path)throw new Error('Document record has no storage path.');
    const {data:removed,error:storageError}=await sb.storage.from('mpid-manuscripts').remove([doc.storage_path]);
    if(storageError)throw storageError;
-   if(!Array.isArray(removed)||!removed.some(item=>item.name===doc.storage_path||item.name===doc.storage_path.split('/').pop())){
-    throw new Error('Storage did not confirm the requested file was removed. Document record was preserved.');
-   }
-   storageRemoved=true;
+   // An empty removal response can mean the file was already absent.
+   // The finalizer checks the exact path in Storage before deleting the record.
+   storageRemoved=Array.isArray(removed)&&removed.some(item=>item.name===doc.storage_path||item.name===doc.storage_path.split('/').pop());
    const {error:finalizeError}=await sb.rpc('mpid_finalize_document_delete',{
     p_document_id:doc.id,p_storage_path:doc.storage_path
    });
