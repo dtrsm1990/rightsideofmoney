@@ -41,3 +41,10 @@
 - Apply a consistent font, weight, point size, alignment, spacing, and capitalization at each heading level. Use title case and consistent body-margin alignment for subsections. List chapters and named front and back matter in the contents. Include subsection entries only when a deliberate book-wide contents design calls for them.
 - Place superscript callouts by cited prose and short footnotes at the bottom of the same page. Place table and chart source notes directly beneath the relevant display. Keep full references in the back matter. Verify every callout resolves, every data period is correct, and every source note stays with its table or chart.
 - Check the entire rendered PDF after content or layout changes, including contents destinations, page numbers, headings, margins, tables, glossary labels, and foreword signature placement. Resolve layout defects before requesting administrator approval. Use the existing private review workflow.
+
+## 2026-12-20 | Money Matters in Matrimony development
+
+- Preserve the existing catalog and manual Bluevine payment workflow. Matrimony uses a standalone offer and the same administrator payment verification and access records. The offer is unseeded pending the course price and Bluevine link.
+- Paid access requires a confirmed Supabase Auth identity and an active, manually verified course entitlement. Private course content and grading keys belong in the private database schema. The current public branch preview is development material.
+- The student migration requires all 57 checkpoints and 314 questions before activating a release. A perfect score advances one checkpoint at a time. Issuance and certificate identity are recorded on completion of the final.
+- The tools keep calculator, readiness and plan entries in memory. The scoreboard retains only the start date and checkmarks in the browser.
