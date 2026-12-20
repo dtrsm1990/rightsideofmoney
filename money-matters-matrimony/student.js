@@ -37,6 +37,8 @@ async function syncSession(session) {
   get("steps").replaceChildren();
   signIn.hidden = Boolean(session);
   get("sign-out").hidden = !session;
+  get("enroll").hidden = true;
+  get("payment").replaceChildren();
   course.hidden = true;
   status.textContent = "";
   if (!session) return;
@@ -47,7 +49,10 @@ async function syncSession(session) {
     renderOverview(data);
     course.hidden = false;
   } catch (error) {
-    if (generation === sessionEpoch) showError(error);
+    if (generation === sessionEpoch) {
+      showError(error);
+      get("enroll").hidden = error.code !== "42501";
+    }
   }
 }
 
@@ -202,5 +207,68 @@ get("sign-out").addEventListener("click", async () => {
 api.auth.onAuthStateChange((event, session) => {
   if (["INITIAL_SESSION", "SIGNED_IN", "SIGNED_OUT"].includes(event)) {
     setTimeout(() => syncSession(session), 0);
+  }
+});
+
+get("register").addEventListener("click", async () => {
+  const email = get("email");
+  const password = get("password");
+  if (!email.reportValidity() || !password.reportValidity()) return;
+  if (password.value.length < 12) {
+    status.textContent = "Choose a password with at least 12 characters.";
+    return;
+  }
+  const button = get("register");
+  button.disabled = true;
+  try {
+    const { data, error } = await api.auth.signUp({
+      email: email.value.trim(), password: password.value,
+      options: { emailRedirectTo: "https://rightsideofmoney.com/money-matters-matrimony/student.html" }
+    });
+    if (data?.session) return;
+    status.textContent = error?.status === 429
+      ? "Registration is temporarily limited. Wait before retrying."
+      : "Check for a confirmation email if this address can register. If you already have an account, sign in.";
+  } catch {
+    status.textContent = "Registration is temporarily unavailable. Try again.";
+  } finally {
+    password.value = "";
+    button.disabled = false;
+  }
+});
+
+get("enroll").addEventListener("click", async () => {
+  const generation = sessionEpoch;
+  const button = get("enroll");
+  button.disabled = true;
+  try {
+    const { data, error } = await api.rpc("rsm_matrimony_create_order");
+    if (generation !== sessionEpoch) return;
+    if (error) {
+      status.textContent = error.code === "55000"
+        ? "Enrollment is currently closed."
+        : "Could not start enrollment. Try again or contact Right Side of Money.";
+      return;
+    }
+    if (data.alreadyEnrolled) {
+      const { data: { session } } = await api.auth.getSession();
+      if (generation === sessionEpoch) await syncSession(session);
+      return;
+    }
+    const target = new URL(data.paymentUrl);
+    if (target.origin !== "https://pay.bluevine.com" || !new RegExp("^/p/[A-Za-z0-9]+$").test(target.pathname)
+        || target.search || target.hash || target.username || target.password) {
+      throw new Error("Unexpected checkout destination");
+    }
+    const amount = new Intl.NumberFormat("en-US", { style: "currency", currency: data.currency });
+    const link = make("a", "Pay " + amount.format(data.amountCents / 100) + " securely through Bluevine");
+    link.href = target.href;
+    get("payment").replaceChildren(make("p", "Order " + data.orderId), link,
+      make("p", "After payment, return here once Right Side of Money verifies your transaction."));
+    status.textContent = "Enrollment order created.";
+  } catch {
+    if (generation === sessionEpoch) status.textContent = "Checkout is unavailable. Try again.";
+  } finally {
+    button.disabled = false;
   }
 });
