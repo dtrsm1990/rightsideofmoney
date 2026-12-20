@@ -659,3 +659,9 @@ A workflow is COMPLETE only after code is deployed, evidence-backed acceptance t
 2026-11-24 | Administrator confirmed updated dashboard live and sample submission immediately appears in revision center without manual refresh.
 
 2026-11-24 | Notification worker v20 active; isolated office-only test event and admin RPC deployed. Sample submit now queues test email. Delivery unverified.
+
+## 2026-12-20 | Money Matters in Matrimony development
+
+- Continued branch `money-matters-matrimony` from checkpoint `5559d87926639b8d1cf8e06bcd8b05f6debba272`. The preview now has 18 lessons across Modules 1–3, 54 lesson questions and 30 assessment questions.
+- Added five calculators, two readiness checks, a 13-check-in accountability scoreboard covering 90 days, and a printable Marriage and Money Master Plan.
+- Staged registration, authenticated student access, server grading and progress, order submission, certificate records, and Course Enrollments payment review. Backend migrations remain unapplied. No production deployment or client communication.
