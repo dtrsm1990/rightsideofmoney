@@ -1,0 +1,206 @@
+"use strict";
+
+const api = window.supabase.createClient("https://rufcgmqpueejoyypnpzn.supabase.co", "sb_publishable_OhU0hXDnWw9OGkyUXHi7hA_j1kYFkei", {
+  auth: { storageKey: "rsm-matrimony-auth", detectSessionInUrl: false }
+});
+const get = id => document.getElementById(id);
+const status = get("status");
+const signIn = get("sign-in");
+const course = get("course");
+const checkpoint = get("checkpoint");
+let sessionEpoch = 0;
+let requestEpoch = 0;
+
+function make(tag, text) {
+  const element = document.createElement(tag);
+  if (text !== undefined) element.textContent = text;
+  return element;
+}
+
+function showError(error) {
+  status.textContent = error.code === "42501"
+    ? "Access requires a verified enrollment. Use the email on your order."
+    : "Your course request could not be completed. Try again or contact Right Side of Money.";
+}
+
+async function rpc(args = {}) {
+  const { data, error } = await api.rpc("rsm_matrimony_student", args);
+  if (error) throw error;
+  return data;
+}
+
+async function syncSession(session) {
+  const generation = ++sessionEpoch;
+  requestEpoch++;
+  checkpoint.replaceChildren();
+  get("certificate").replaceChildren();
+  get("steps").replaceChildren();
+  signIn.hidden = Boolean(session);
+  get("sign-out").hidden = !session;
+  course.hidden = true;
+  status.textContent = "";
+  if (!session) return;
+
+  try {
+    const data = await rpc();
+    if (generation !== sessionEpoch) return;
+    renderOverview(data);
+    course.hidden = false;
+  } catch (error) {
+    if (generation === sessionEpoch) showError(error);
+  }
+}
+
+function renderOverview(data) {
+  const progress = get("completion");
+  progress.value = data.passedThrough;
+  get("progress-text").textContent = data.passedThrough + " of 57 checkpoints complete";
+  const steps = get("steps");
+  steps.replaceChildren();
+  for (const step of data.steps) {
+    const item = make("li");
+    const button = make("button", step.title);
+    button.type = "button";
+    button.disabled = step.position > data.passedThrough + 1;
+    button.addEventListener("click", () => loadStep(data, step.position));
+    item.append(button);
+    steps.append(item);
+  }
+  renderCertificate(data);
+}
+
+function renderCertificate(data) {
+  const certificate = get("certificate");
+  certificate.replaceChildren();
+  if (!data.certificateId || !data.completedAt) return;
+  const name = make("input");
+  name.maxLength = 100;
+  name.required = true;
+  const label = make("label", "Name on certificate");
+  label.append(name);
+  const form = make("form");
+  const printedName = make("p");
+  printedName.className = "certificate-name";
+  const date = new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "America/Los_Angeles" });
+  form.append(label, make("button", "Print certificate"));
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    if (!name.value.trim()) return;
+    printedName.textContent = name.value.trim();
+    window.print();
+  });
+  certificate.append(make("h2", "Certificate of Completion"), printedName,
+    make("p", "Money Matters in Matrimony"), make("p", "Right Side of Money"),
+    make("p", date.format(new Date(data.completedAt))),
+    make("p", "Certificate ID " + data.certificateId), form);
+}
+
+async function loadStep(data, position) {
+  const request = ++requestEpoch;
+  status.textContent = "Loading checkpoint…";
+  checkpoint.replaceChildren();
+  try {
+    const step = await rpc({ p_version: data.version, p_position: position });
+    if (request !== requestEpoch) return;
+    status.textContent = "";
+    renderStep(data, position, step, request);
+  } catch (error) {
+    if (request === requestEpoch) showError(error);
+  }
+}
+
+function renderStep(data, position, step, request) {
+  const heading = make("h2", step.title);
+  heading.tabIndex = -1;
+  checkpoint.append(heading);
+  for (const [key, title] of [["reading", "Lesson"], ["scenario", "Household scenario"], ["exercise", "Activity"]]) {
+    if (typeof step.body[key] === "string" && step.body[key]) {
+      checkpoint.append(make("h3", title), make("p", step.body[key]));
+    }
+  }
+  const form = make("form");
+  const lesson = position < 57 && position % 7 !== 0;
+  const activity = make("input");
+  if (lesson) {
+    activity.type = "checkbox";
+    activity.required = true;
+    const label = make("label", "I completed or safely adapted the activity.");
+    label.prepend(activity, " ");
+    form.append(label);
+  }
+  step.questions.forEach((question, index) => {
+    const fieldset = make("fieldset");
+    fieldset.append(make("legend", question.prompt));
+    question.choices.forEach((choice, choiceIndex) => {
+      const label = make("label");
+      const input = make("input");
+      Object.assign(input, { type: "radio", name: "q" + index, value: choiceIndex + 1, required: true });
+      label.append(input, " " + choice);
+      fieldset.append(label);
+    });
+    form.append(fieldset);
+  });
+  const grade = make("button", "Submit answers");
+  const feedback = make("div");
+  feedback.setAttribute("aria-live", "polite");
+  form.append(grade, feedback);
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    const fields = new FormData(form);
+    grade.disabled = true;
+    feedback.replaceChildren(make("p", "Grading attempt…"));
+    try {
+      const result = await rpc({
+        p_position: position,
+        p_version: data.version,
+        p_activity_confirmed: activity.checked,
+        p_answers: step.questions.map((_, i) => Number(fields.get("q" + i)))
+      });
+      if (request !== requestEpoch) return;
+      Object.assign(data, result);
+      feedback.replaceChildren(make("p", result.score + " of " + result.total + (result.passed ? " · Passed" : " · Review and retake")));
+      const list = make("ol");
+      result.feedback.forEach(item => list.append(make("li", (item.correct ? "Correct. " : "Review. ") + item.explanation)));
+      feedback.append(list);
+      renderOverview(data);
+    } catch (error) {
+      if (request === requestEpoch) {
+        feedback.replaceChildren();
+        showError(error);
+      }
+    } finally {
+      grade.disabled = false;
+    }
+  });
+  checkpoint.append(form);
+  heading.focus();
+}
+
+signIn.addEventListener("submit", async event => {
+  event.preventDefault();
+  const button = signIn.querySelector("button");
+  button.disabled = true;
+  try {
+    const { error } = await api.auth.signInWithPassword({
+      email: get("email").value.trim(),
+      password: get("password").value
+    });
+    if (error) status.textContent = "Sign-in failed. Check your credentials and try again.";
+  } catch {
+    status.textContent = "Sign-in is temporarily unavailable. Try again.";
+  } finally {
+    get("password").value = "";
+    button.disabled = false;
+  }
+});
+
+get("sign-out").addEventListener("click", async () => {
+  const { error } = await api.auth.signOut({ scope: "local" });
+  if (error) status.textContent = "Sign-out failed. Try again.";
+});
+
+api.auth.onAuthStateChange((event, session) => {
+  if (["INITIAL_SESSION", "SIGNED_IN", "SIGNED_OUT"].includes(event)) {
+    setTimeout(() => syncSession(session), 0);
+  }
+});
