@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Money Matters in Matrimony | Student Course</title>
+  <link rel="stylesheet" href="../3-day-money/assets/course.css">
+  <style>
+    [hidden] { display: none !important }
+    body { margin: 0; font: 1rem/1.55 system-ui, sans-serif; background: #faf7ef; color: #181510 }
+    header { background: #111; color: #f4d78a; padding: 1.75rem max(1rem, 6vw) }
+    header img { width: 100px; height: auto }
+    main { max-width: 70rem; margin: auto; padding: clamp(1rem, 4vw, 2rem) }
+    article, form { padding: 1rem; background: #fff; border-radius: 8px }
+    article:empty, #certificate:empty { display: none }
+    label { display: block; margin: .5rem 0 }
+    input:not([type=radio],[type=checkbox]) { display: block; width: min(100%, 28rem); box-sizing: border-box; padding: .65rem }
+    button { font: inherit; padding: .65rem; border: 1px solid #92702a; border-radius: 6px; background: #f4d78a; color: #17120a; cursor: pointer }
+    button:disabled { opacity: .65; cursor: default }
+    fieldset { margin: 1rem 0; min-width: 0; border: 1px solid #c8ad76 }
+    progress { width: 100%; accent-color: #997324 }
+    #steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: .6rem; padding-left: 2rem }
+    #steps button { width: 100%; text-align: left }
+    #certificate { margin: 1rem 0; padding: 2rem; background: white; border: 2px solid #997324; text-align: center }
+    #certificate input { margin: .5rem auto }
+    .certificate-name { font-size: 1.5rem; font-weight: bold }
+    @media print {
+      header, #status, #progress-text, #completion, #steps, #checkpoint, #certificate form { display: none }
+    }
+  </style>
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.js"></script>
+  <script defer src="student.js"></script>
+</head>
+<body>
+<header>
+  <img src="../rsm-logo.png" alt="Right Side of Money">
+  <h1>Money Matters in Matrimony</h1>
+  <p>Building Love, Financial Unity &amp; Generational Wealth</p>
+  <p>Darrell Thompson and Nichelle Thompson</p>
+  <button id="sign-out" hidden>Sign out</button>
+</header>
+<main>
+  <noscript>Enable JavaScript to access the course.</noscript>
+  <p id="status" role="status"></p>
+  <form id="sign-in">
+    <h2>Student sign-in</h2>
+    <label for="email">Enrollment email</label><input id="email" type="email" autocomplete="username" required>
+    <label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required>
+    <button>Sign in</button>
+  </form>
+  <section id="course" hidden>
+    <p id="progress-text"></p>
+    <progress id="completion" max="57" value="0" aria-label="Course progress"></progress>
+    <ol id="steps" aria-label="Course checkpoints"></ol>
+    <article id="checkpoint"></article>
+    <section id="certificate" aria-label="Completion certificate"></section>
+  </section>
+</main>
+</body>
+</html>
