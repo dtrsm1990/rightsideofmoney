@@ -103,3 +103,9 @@ Evidence: 2337748.
 ## 2026-12-18 | Paperback cover generation
 
 - A synthetic full-wrap cover was rebuilt against a 41-page PDF treated as 42 print pages. Both artwork panels remained at original scale. A changed spine containing visible artwork was rejected. Exact-dimension output was stable on a repeat run. Dashboard integration and KDP acceptance are unverified.
+
+## 2026-12-20 | Money Matters in Matrimony branch checks
+
+- GitHub readback verified the course, tools, student shell, candidate migrations, and dashboard change. Simulated DOM execution tested all 20 preview checkpoints, including the lesson activity requirement, failed attempts, perfect retakes, and sequential unlocking. The lesson and assessment bank contained 84 questions with valid answer indexes and explanations.
+- Nine calculator result cases passed, including zero-rate mortgage and savings growth. Simulated rendering exercised both readiness forms, the end of the 90-day scoreboard, and Master Plan generation.
+- Verified references to the existing RSM logo and 3-Day Introduction to Understanding Money stylesheet. Student scripts and the modified dashboard course script parsed. A browser layout pass and authenticated database, payment, and certificate checks remain open.
