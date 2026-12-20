@@ -124,3 +124,9 @@ Evidence: 2337748.
 ## 2026-12-18 | Enforce standing editorial standards in the portal
 
 - Use the standing editorial and print-proof standards in the decision log as the review checklist now. Add heading hierarchy, contents depth, citation placement and linkage, and whole-proof pagination checks to the automated renderer and existing editorial QA stage. Verify on an isolated manuscript before enabling a release gate. The policy is recorded. Automated enforcement is pending.
+
+## 2026-12-20 | Money Matters in Matrimony development
+
+- Complete Modules 4–8, assessments for Modules 3–8, and the 50-question final. Review curriculum and calculations against primary financial education sources. Seed the reviewed release privately, keeping all paid answer keys server-side.
+- The available Supabase test project is inactive. Use active isolated staging to execute both migrations, then test confirmed registration, unpaid and revoked entitlement denial, exact price manual payment, ordered completion, cross-account isolation, and certificate retry behavior. Verify desktop, tablet and mobile in a browser.
+- Adapt the course access notifier for Matrimony's password sign-in instructions. The current notifier assumes legacy course codes. Verify the email in preview mode with a synthetic order. Confirm the approved Matrimony price, Bluevine payment link, and auth email redirect before enabling checkout.
