@@ -48,7 +48,10 @@
     <label for="email">Enrollment email</label><input id="email" type="email" autocomplete="username" required>
     <label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required>
     <button>Sign in</button>
+    <button id="register" type="button">Register</button>
   </form>
+  <button id="enroll" type="button" hidden>Start enrollment</button>
+  <div id="payment"></div>
   <section id="course" hidden>
     <p id="progress-text"></p>
     <progress id="completion" max="57" value="0" aria-label="Course progress"></progress>
