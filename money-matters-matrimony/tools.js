@@ -117,3 +117,133 @@ function renderReadiness(container) {
 
 renderCalculators(document.getElementById("calculators"));
 renderReadiness(document.getElementById("readiness"));
+
+const scoreboardKey = "rsm-matrimony-90-day-v1";
+const milestones = [
+  "Agree on a safe way to hold your weekly money meeting.",
+  "Build a baseline budget and verify one estimated figure.",
+  "Map the next pay cycle and identify its lowest balance.",
+  "Choose working rules for shared bills and flexible spending.",
+  "Fund the next irregular bill and set its review date.",
+  "Choose a starter emergency reserve milestone.",
+  "Review debts and choose the next action your budget supports.",
+  "Check near-term family costs and name one tradeoff.",
+  "Review one household protection priority.",
+  "Decide who will verify a long-term savings assumption.",
+  "Assign backups for essential bills and household tasks.",
+  "Run a monthly budget close and make one adjustment.",
+  "Review the Master Plan and set the next 90-day review date."
+];
+
+function scoreboard(container) {
+  let state = { start: "", done: [] };
+  let persisted = true;
+  try {
+    const prior = JSON.parse(localStorage.getItem(scoreboardKey) || "null");
+    if (prior && typeof prior.start === "string" && Array.isArray(prior.done)) state = prior;
+  } catch {
+    persisted = false;
+  }
+  const label = make("label", "Program start date");
+  const date = make("input");
+  date.type = "date";
+  date.value = state.start;
+  label.append(date);
+  const progress = make("progress");
+  progress.max = milestones.length;
+  progress.setAttribute("aria-label", "Weekly check-ins complete");
+  const report = make("p");
+  report.setAttribute("role", "status");
+  const list = make("ol");
+  const weeks = milestones.map((milestone, index) => {
+    const row = make("li");
+    const label = make("label");
+    const mark = make("input");
+    mark.type = "checkbox";
+    mark.checked = state.done.includes(index);
+    const window = make("span");
+    const detail = make("p", milestone);
+    label.append(mark, " ", window);
+    row.append(label, detail);
+    list.append(row);
+    mark.addEventListener("change", () => {
+      state.done = weeks.flatMap((week, i) => week.mark.checked ? [i] : []);
+      update();
+    });
+    return { mark, window };
+  });
+  const dates = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+  const day = 86_400_000;
+
+  function update() {
+    const start = Date.parse(state.start);
+    progress.value = state.done.length;
+    weeks.forEach(({ window, mark }, i) => {
+      const title = "Check-in " + (i + 1);
+      const first = start + 7 * i * day;
+      const last = start + Math.min(89, 7 * i + 6) * day;
+      mark.disabled = !Number.isFinite(start);
+      window.textContent = Number.isFinite(start)
+        ? title + " · " + dates.format(first) + " to " + dates.format(last)
+        : title;
+    });
+    try { localStorage.setItem(scoreboardKey, JSON.stringify(state)); } catch { persisted = false; }
+    report.textContent = state.done.length + " of 13 check-ins complete." +
+      (persisted ? "" : " This browser could not save your check-ins.");
+  }
+
+  date.addEventListener("change", () => { state.start = date.value; update(); });
+  container.append(label, progress, report, list);
+  update();
+}
+
+function masterPlan(container) {
+  const form = make("form");
+  const prompts = [
+    ["Household priority", "What outcome matters most to both of you?"],
+    ["First measurable goal", "What are the target, deadline and affordable monthly action?"],
+    ["Money meeting", "When will you meet, and what three items will you review?"],
+    ["Household spending agreement", "What requires a joint decision? Who owns and backs up essential bills?"],
+    ["Risk and reserve plan", "What would you change first if income fell, and what reserve milestone comes next?"],
+    ["Long-term action", "Which decision will you verify before acting, and who will verify it?"],
+    ["Next review", "What will count as progress at the next review, and when will you meet?"]
+  ];
+  const entries = prompts.map(([title, hint], index) => {
+    const id = "plan-" + index;
+    const label = make("label", title);
+    label.htmlFor = id;
+    const instructions = make("p", hint);
+    instructions.id = id + "-hint";
+    const input = make("textarea");
+    input.id = id;
+    input.rows = 3;
+    input.maxLength = 500;
+    input.required = true;
+    input.setAttribute("aria-describedby", instructions.id);
+    form.append(label, instructions, input);
+    return { title, input };
+  });
+  const result = make("article");
+  result.id = "plan-output";
+  result.hidden = true;
+  const print = make("button", "Print Master Plan");
+  print.type = "button";
+  print.hidden = true;
+  print.addEventListener("click", () => window.print());
+  form.append(make("button", "Build our plan"));
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    if (entries.some(({ input }) => !input.value.trim())) return;
+    result.replaceChildren(make("h2", "Marriage and Money Master Plan"));
+    for (const { title, input } of entries) result.append(make("h3", title), make("p", input.value.trim()));
+    result.hidden = false;
+    print.hidden = false;
+    result.tabIndex = -1;
+    result.focus();
+  });
+  form.addEventListener("input", () => { result.hidden = true; print.hidden = true; });
+  container.append(form, result, print);
+}
+
+scoreboard(document.getElementById("scoreboard"));
+masterPlan(document.getElementById("master-plan"));
