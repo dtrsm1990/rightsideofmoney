@@ -55,6 +55,45 @@ alter table rsm_matrimony_private.question enable row level security;
 alter table rsm_matrimony_private.progress enable row level security;
 revoke all on all tables in schema rsm_matrimony_private from public, anon, authenticated;
 
+-- Published content is read-only at runtime. Activation validates the complete 57-step bank.
+create function rsm_matrimony_private.validate_activation()
+returns trigger
+language plpgsql
+set search_path = ''
+as $function$
+begin
+  if new.active and exists (
+    select 1 from generate_series(1, 57) as step_number(position)
+    where not exists (
+      select 1 from rsm_matrimony_private.step s
+      where s.version = new.version and s.position = step_number.position
+    ) or exists (
+      select 1
+      from generate_series(1, case
+        when step_number.position = 57 then 50
+        when step_number.position % 7 = 0 then 15 else 3 end) as q_number(ordinal)
+      where not exists (
+        select 1 from rsm_matrimony_private.question q
+        where q.version = new.version and q.position = step_number.position
+          and q.ordinal = q_number.ordinal
+      )
+    ) or exists (
+      select 1 from rsm_matrimony_private.question q
+      where q.version = new.version and q.position = step_number.position
+        and q.ordinal > case when step_number.position = 57 then 50
+          when step_number.position % 7 = 0 then 15 else 3 end
+    )
+  ) then
+    raise exception using errcode = '23514', message = 'The Matrimony release is incomplete';
+  end if;
+  return new;
+end;
+$function$;
+
+create trigger rsm_matrimony_verify_bank_on_activation
+  before insert or update of active on rsm_matrimony_private.release
+  for each row execute function rsm_matrimony_private.validate_activation();
+
 create function public.rsm_matrimony_student(
   p_version integer default null,
   p_position integer default null,
