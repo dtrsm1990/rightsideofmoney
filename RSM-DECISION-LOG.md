@@ -72,3 +72,7 @@ Benchmark instructional design against UCLA Extension’s Personal Financial Pla
 ## Money Matters in Matrimony | Full beginner-to-capstone review
 
 Explain terms before asking learners to apply them. Build from disclosure and cash flow to credit, household decisions, protection, investing and a shared 90-day plan. Use original lesson prose, constructed household examples and source links for supporting financial guidance.
+
+## Money Matters in Matrimony | Audience positioning
+
+The primary audience is engaged couples preparing to combine their financial lives. Couples who are already married can start with their current arrangements and use the same course to establish or revise agreements they missed before marriage. Carry both starting points through the welcome and final Master Plan handoff.
