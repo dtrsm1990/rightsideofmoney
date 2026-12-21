@@ -118,9 +118,22 @@ function renderStep(data, position, step, request) {
   const heading = make("h2", step.title);
   heading.tabIndex = -1;
   checkpoint.append(heading);
+  if (Array.isArray(step.body.readiness)) {
+    const readiness = make("section");
+    readiness.append(make("h3", "Opening readiness assessment"),
+      make("p", "Mark what you could confidently say today. Choose an unchecked item to focus on. These choices stay on this screen and are not graded."));
+    for (const item of step.body.readiness) {
+      const label = make("label");
+      const check = make("input");
+      check.type = "checkbox";
+      label.append(check, " " + item);
+      readiness.append(label);
+    }
+    checkpoint.append(readiness);
+  }
   for (const [key, title] of [["reading", "Lesson"], ["scenario", "Household scenario"], ["exercise", "Activity"]]) {
     if (typeof step.body[key] === "string" && step.body[key]) {
-      checkpoint.append(make("h3", title), make("p", step.body[key]));
+      checkpoint.append(make("h3", title), ...step.body[key].split("\n\n").map(paragraph => make("p", paragraph)));
     }
   }
   const form = make("form");
