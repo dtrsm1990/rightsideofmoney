@@ -138,3 +138,7 @@ The curriculum is complete. Use active isolated Supabase staging for both candid
 ## Money Matters in Matrimony | Approved offer
 
 The owner supplied the $297 regular price, Bluevine link and exact branded course title. The offer migration seeds the catalog and price with checkout disabled. The supplied emblem still needs to be installed in the branch because the attachment transfer could not reserve a workspace directory. Confirm the payment amount in isolated staging and complete the existing release checks before opening enrollment.
+
+## Money Matters in Matrimony | Curriculum rebuild
+
+Continue the substantive rewrite across Modules 2–8. Review each module assessment and the final against the revised material. Production contains the earlier inactive seed. Replace it with a new reviewed release version before opening checkout.
