@@ -669,3 +669,7 @@ A workflow is COMPLETE only after code is deployed, evidence-backed acceptance t
 ## Money Matters in Matrimony | Curriculum complete
 
 The development branch contains all eight modules, 48 lessons, 144 lesson checks, 120 module assessment questions and a 50-question final. The full bank totals 314 questions. The authenticated student page links to the existing tools. A source exporter builds a private, inactive release seed. Production is untouched.
+
+## Money Matters in Matrimony | Curriculum rebuild
+
+The author rejected the brief lesson format. Module 1 has been rewritten as six substantive lessons with worked cases and activities. Modules 2–8 and the full assessment alignment require editorial revision before release.
