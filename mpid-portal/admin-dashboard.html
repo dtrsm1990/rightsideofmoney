@@ -1802,7 +1802,14 @@ const appendVersion=(d,row)=>{
  if(!archive){archive=document.createElement('details');archive.className='audit-advanced';archive.append(document.createElement('summary'));archives.set(host,archive);}
  archive.append(row);
 };
-for(const d of visible){const row=document.createElement('div');row.style.cssText='border-top:1px solid var(--line);padding:12px 0';const title=document.createElement('p');title.textContent=d.file_name+' | '+d.status;row.append(title);const date=document.createElement('p');date.className='note';date.textContent='Created: '+submissionDate(d.created_at)+' | Version: '+d.id.slice(0,8);row.append(date);const add=(label,fn)=>{const b=document.createElement('button');b.textContent=label;b.className='secondary';b.style.marginRight='8px';b.onclick=async()=>{b.disabled=true;try{await requireAdmin();if(pid!==$('selectedProject').value)throw Error('Project selection changed.');await fn();}catch(e){stageMsg(err(e));}finally{b.disabled=false;}};row.append(b);};const getFile=async()=>{const {data:b,error:e}=await sb.storage.from('mpid-editorial-staging').download(d.storage_path);if(e)throw e;return b;};
+for(const d of visible){const row=document.createElement('div');row.style.cssText='border-top:1px solid var(--line);padding:12px 0';const title=document.createElement('p');title.textContent=d.file_name+' | '+d.status;row.append(title);const date=document.createElement('p');date.className='note';date.textContent='Created: '+submissionDate(d.created_at)+' | Version: '+d.id.slice(0,8);row.append(date);const add=(label,fn)=>{const b=document.createElement('button');b.textContent=label;b.className='secondary';b.style.marginRight='8px';b.onclick=async()=>{b.disabled=true;try{await requireAdmin();if(pid!==$('selectedProject').value)throw Error('Project selection changed.');await fn();}catch(e){stageMsg(err(e));}finally{b.disabled=false;}};row.append(b);};const getFile=async()=>{
+ const isGeneratedAudit=d.document_type==='editorial_report'&&d.storage_path.startsWith('projects/'+pid+'/private-ai-review/dashboard-reports/');
+ const bucket=isGeneratedAudit?'mpid-manuscripts':'mpid-editorial-staging';
+ const {data:file,error}=await sb.storage.from(bucket).download(d.storage_path);
+ if(error)throw error;
+ if(!file)throw Error('The private review file is unavailable.');
+ return file;
+};
 if(d.status==='pending_review'&&d.file_name==='RSM_Editorial_Assessment_Action_Plan.docx'&&!(data||[]).some(x=>x.file_name==='RSM_Editorial_Findings_Author_Instructions.docx'))add('Generate Detailed Author Findings',async()=>{
  const project=projects.find(p=>p.id===pid);if(!project)throw Error('Project not found.');const packageName=String(project.package||'').trim();if(!packageName)throw Error('No package selected. Editorial scope cannot be determined.');
  const {data:runs,error:runError}=await sb.from('rsm_manuscript_edit_runs').select('id,total_segments,completed_segments,approved_package').eq('project_id',pid).in('status',['review','completed']).order('created_at',{ascending:false}).limit(25);
