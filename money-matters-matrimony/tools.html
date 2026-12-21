@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Money Matters in Matrimony | Financial Tools</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; font: 1rem/1.55 system-ui, sans-serif; color: #181510; background: #faf7ef }
+    header { padding: 2.25rem max(1rem, 8vw); background: #111; color: #f4d78a }
+    header img { width: 100px; height: auto }
+    header a { color: #fff }
+    main { max-width: 72rem; padding: 1rem clamp(1rem, 4vw, 3rem) 3rem; margin: auto }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1rem }
+    form { padding: 1.25rem; border: 1px solid #d8c69b; border-radius: 12px; background: white }
+    h2 { line-height: 1.2 }
+    form h2 { font-size: 1.25rem; margin-top: 0 }
+    label, output { display: block; margin: 0.65rem 0 }
+    input[type=number] { display: block; width: 100%; padding: 0.65rem; font: inherit; border: 1px solid #726a5b; border-radius: 5px }
+    button { background: #f4d78a; color: #111; border: 1px solid #997324; border-radius: 5px; padding: 0.7rem 1rem; font: inherit; font-weight: 700; cursor: pointer }
+    a { color: #694b09 }
+  
+    #scoreboard progress { display: block; width: 100%; accent-color: #997324 }
+    #master-plan textarea { display: block; width: 100%; padding: .6rem; font: inherit }
+    #plan-output p { white-space: pre-wrap; overflow-wrap: anywhere }
+    @media print {
+      header, main > :not(#plan-section), #plan-section > :not(#master-plan), #master-plan > :not(#plan-output) { display: none }
+    }
+  </style>
+  <script defer src="tools.js"></script>
+</head>
+<body>
+  <header><img src="../rsm-logo.png" alt="Right Side of Money"><h1>Financial tools</h1><a href="./student.html">Return to Money Matters in Matrimony</a></header>
+  <main>
+    <p>Use sample figures or your own estimates. Calculator and readiness entries stay in this page.</p>
+    <section aria-labelledby="calc-heading"><h2 id="calc-heading">Household calculators</h2><div id="calculators" class="cards"></div></section>
+    <section aria-labelledby="ready-heading"><h2 id="ready-heading">Readiness check</h2><p>Use these checklists to choose habits to practice. Complete the couples check together when it’s safe to do so.</p><div id="readiness" class="cards"></div></section>
+    <section aria-labelledby="score-heading"><h2 id="score-heading">90-day accountability scoreboard</h2><p>Choose a start date, then mark each check-in as you finish it. This browser saves the start date and checkmarks.</p><div id="scoreboard"></div></section>
+    <section id="plan-section" aria-labelledby="plan-heading"><h2 id="plan-heading">Marriage and Money Master Plan</h2><p>Build and print a plan without account identifiers or sensitive details. Entries clear when you leave this page.</p><div id="master-plan"></div></section>
+    <p>Further reading from the <a href="https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/">CFPB’s Your Money, Your Goals toolkit</a> and <a href="https://www.investor.gov/financial-tools-calculators/calculators/savings-goal-calculator">Investor.gov’s Savings Goal Calculator</a>.</p>
+  </main>
+</body>
+</html>
