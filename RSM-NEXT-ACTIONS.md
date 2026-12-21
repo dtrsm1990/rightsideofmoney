@@ -142,3 +142,7 @@ The owner supplied the $297 regular price, Bluevine link and exact branded cours
 ## Money Matters in Matrimony | Curriculum rebuild
 
 Continue the substantive rewrite across Modules 2–8. Review each module assessment and the final against the revised material. Production contains the earlier inactive seed. Replace it with a new reviewed release version before opening checkout.
+
+## Money Matters in Matrimony | Instruction and disclosure
+
+Expand Modules 3–8 and confirm all assessments align with the revised teaching before replacing the inactive production seed and opening checkout.
