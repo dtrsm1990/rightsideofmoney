@@ -677,3 +677,7 @@ The author rejected the brief lesson format. Module 1 has been rewritten as six 
 ## Money Matters in Matrimony | Instruction and disclosure
 
 Modules 1 and 2 contain expanded instruction, and all eight modules have opening readiness checks. Module 2 includes private financial disclosure, verification, and a household operating agreement.
+
+## Money Matters in Matrimony | Professional course benchmark
+
+The substantive lesson rebuild now covers Modules 1–3. Module 3 teaches the monthly baseline, pay-date cash gaps, account contributions, irregular expense funding, emergency reserves and the monthly close with step-by-step examples.
