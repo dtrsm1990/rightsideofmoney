@@ -25,8 +25,14 @@
     #certificate { margin: 1rem 0; padding: 2rem; background: white; border: 2px solid #997324; text-align: center }
     #certificate input { margin: .5rem auto }
     .certificate-name { font-size: 1.5rem; font-weight: bold }
+    #roadmap-list button { margin: .2rem 0; text-align: left }
+    #roadmap-sheet:empty { display: none }
+    #roadmap-sheet { margin: 1rem 0; padding: 1.2rem; border: 1px solid #ad873f; background: white }
     @media print {
-      header, #status, #progress-text, #student-tools, #completion, #steps, #checkpoint, #certificate form { display: none }
+      header, #status, #sign-in, #enroll, #payment, #progress-text, #student-tools, #completion, #resume-course, #steps, #checkpoint, #certificate form, #roadmap-title, #roadmap > p, #roadmap-list, #roadmap-sheet button { display: none !important }
+      body[data-print-target="roadmap"] #certificate,
+      body:not([data-print-target="roadmap"]) #roadmap { display: none !important }
+      #roadmap-sheet li { break-inside: avoid }
     }
   </style>
   <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.js"></script>
@@ -56,8 +62,15 @@
     <p id="progress-text"></p>
     <p id="student-tools"><a href="tools.html">Calculators, readiness checks, scoreboard and Master Plan</a></p>
     <progress id="completion" max="57" value="0" aria-label="Course progress"></progress>
+    <button id="resume-course" type="button">Start course</button>
     <ol id="steps" aria-label="Course checkpoints"></ol>
     <article id="checkpoint"></article>
+    <section id="roadmap" aria-labelledby="roadmap-title">
+      <h2 id="roadmap-title">Your module action plans</h2>
+      <p>Pass a module final to unlock its printable action plan.</p>
+      <ol id="roadmap-list"></ol>
+      <article id="roadmap-sheet"></article>
+    </section>
     <section id="certificate" aria-label="Completion certificate"></section>
   </section>
 </main>
