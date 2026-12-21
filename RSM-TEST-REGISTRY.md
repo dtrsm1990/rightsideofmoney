@@ -133,3 +133,7 @@ Checked Module 3’s six revised readings and verified that each retains its ali
 ## Money Matters in Matrimony | Full beginner-to-capstone review
 
 Verified 57 checkpoints, 314 unique question prompts, and a worked example and practice exercise in each of the 48 lessons. Compiled the standalone review script and verified feedback is absent from initial quiz markup. Automated originality screening and live paid enrollment testing were not performed.
+
+## Money Matters in Matrimony | Printable action roadmap
+
+Simulated student dashboard checks verified module action plans unlock after each module final, the combined roadmap unlocks after all eight, and both print controls target the action plan. The server-backed certificate remains final-exam gated. Admin course order integration is on the development branch. Authenticated enrollment and live print checks remain pending.
