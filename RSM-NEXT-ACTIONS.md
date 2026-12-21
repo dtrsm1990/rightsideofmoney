@@ -150,3 +150,7 @@ Expand Modules 3–8 and confirm all assessments align with the revised teaching
 ## Money Matters in Matrimony | Professional course benchmark
 
 Continue the deeper rewrite through Modules 4–8. Each lesson must show the decision process, assumptions and limits, a worked example, a household exercise and aligned graded feedback. Review the cumulative case exam and Master Plan after the rewrite.
+
+## Money Matters in Matrimony | Full beginner-to-capstone review
+
+Owner review is available for all eight modules. Resolve editorial feedback, validate technical financial guidance and assessment alignment, export a new inactive private seed, and complete authenticated testing before opening enrollment.
