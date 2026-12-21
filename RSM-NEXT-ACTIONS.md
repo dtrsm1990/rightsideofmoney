@@ -146,3 +146,7 @@ Continue the substantive rewrite across Modules 2–8. Review each module assess
 ## Money Matters in Matrimony | Instruction and disclosure
 
 Expand Modules 3–8 and confirm all assessments align with the revised teaching before replacing the inactive production seed and opening checkout.
+
+## Money Matters in Matrimony | Professional course benchmark
+
+Continue the deeper rewrite through Modules 4–8. Each lesson must show the decision process, assumptions and limits, a worked example, a household exercise and aligned graded feedback. Review the cumulative case exam and Master Plan after the rewrite.
