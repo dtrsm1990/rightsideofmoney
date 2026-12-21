@@ -23,13 +23,13 @@ function buildSql(bank, version) {
   const unique = new Set();
 
   for (const [index, checkpoint] of bank.entries()) {
-    const [title, reading, scenario, exercise, items] = checkpoint;
+    const [title, reading, scenario, exercise, items, readiness] = checkpoint;
     const position = index + 1;
     const expected = position === 57 ? 50 : position % 7 === 0 ? 15 : 3;
     if (![title, reading, scenario, exercise].every(x => typeof x === "string")
         || !title.trim() || !reading.trim() || (expected === 3 && (!scenario.trim() || !exercise.trim()))
         || !Array.isArray(items) || items.length !== expected) throw new Error("Invalid checkpoint " + position);
-    steps.push("(" + [version, position, literal(title), literal(JSON.stringify({ reading, scenario, exercise })) + "::jsonb"].join(", ") + ")");
+    steps.push("(" + [version, position, literal(title), literal(JSON.stringify({ reading, scenario, exercise, readiness })) + "::jsonb"].join(", ") + ")");
     for (const [ordinal, [prompt, choices, correct, explanation]] of items.entries()) {
       if (typeof prompt !== "string" || !prompt.trim() || unique.has(prompt)
           || typeof explanation !== "string" || !explanation.trim()
