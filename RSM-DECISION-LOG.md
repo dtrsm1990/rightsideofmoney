@@ -48,3 +48,7 @@
 - Paid access requires a confirmed Supabase Auth identity and an active, manually verified course entitlement. Private course content and grading keys belong in the private database schema. The current public branch preview is development material.
 - The student migration requires all 57 checkpoints and 314 questions before activating a release. A perfect score advances one checkpoint at a time. Issuance and certificate identity are recorded on completion of the final.
 - The tools keep calculator, readiness and plan entries in memory. The scoreboard retains only the start date and checkmarks in the browser.
+
+## Money Matters in Matrimony | Release handling
+
+Keep the full development preview and its answer key out of the production deployment. Export the reviewed content into a private inactive seed for the authenticated course. Keep the offer closed through staging and runtime verification.
