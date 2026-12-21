@@ -124,3 +124,7 @@ Evidence: 2337748.
 ## 2026-12-18 | Enforce standing editorial standards in the portal
 
 - Use the standing editorial and print-proof standards in the decision log as the review checklist now. Add heading hierarchy, contents depth, citation placement and linkage, and whole-proof pagination checks to the automated renderer and existing editorial QA stage. Verify on an isolated manuscript before enabling a release gate. The policy is recorded. Automated enforcement is pending.
+
+## Money Matters in Matrimony | Production launch
+
+Monitor the first real Matrimony enrollment for confirmation-email delivery and verify the Course Enrollments order against Bluevine before granting access. Install the approved standalone course emblem when its attachment bytes are available.
