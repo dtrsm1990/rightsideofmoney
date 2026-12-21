@@ -659,3 +659,7 @@ A workflow is COMPLETE only after code is deployed, evidence-backed acceptance t
 2026-11-24 | Administrator confirmed updated dashboard live and sample submission immediately appears in revision center without manual refresh.
 
 2026-11-24 | Notification worker v20 active; isolated office-only test event and admin RPC deployed. Sample submit now queues test email. Delivery unverified.
+
+## Money Matters in Matrimony | Production launch
+
+Production Matrimony release 2 and the approved $297 offer were enabled. Website enrollment link committed at aa66c5b; student roadmap at c7c1f3f; Course Enrollments update at 0b2b113. Notifier deployed as version 3.
