@@ -665,3 +665,7 @@ A workflow is COMPLETE only after code is deployed, evidence-backed acceptance t
 - Continued branch `money-matters-matrimony` from checkpoint `5559d87926639b8d1cf8e06bcd8b05f6debba272`. The preview now has 30 lessons across Modules 1–5, 90 lesson questions and 60 assessment questions.
 - Added five calculators, two readiness checks, a 13-check-in accountability scoreboard covering 90 days, and a printable Marriage and Money Master Plan.
 - Staged registration, authenticated student access, server grading and progress, order submission, certificate records, and Course Enrollments payment review. Backend migrations remain unapplied. No production deployment or client communication.
+
+## Money Matters in Matrimony | Curriculum complete
+
+The development branch contains all eight modules, 48 lessons, 144 lesson checks, 120 module assessment questions and a 50-question final. The full bank totals 314 questions. The authenticated student page links to the existing tools. A source exporter builds a private, inactive release seed. Production is untouched.
