@@ -60,3 +60,7 @@ Instruction comes before grading. Each lesson must teach a usable idea, demonstr
 ## Money Matters in Matrimony | Instruction and disclosure
 
 Right Side of Money courses should deliver substantially more value than their price. Each module teaches decision-making through worked cases and practical exercises. Opening readiness is non-graded. Graded feedback appears after submission. Couples keep disclosed financial information off-platform and can adapt activities if joint disclosure is unsafe.
+
+## Money Matters in Matrimony | Shared starting point and module outcomes
+
+Begin the course with individual money histories, stress reactions, and a dated financial baseline. Partners compare what is safe to share and choose an immediate action based on essentials, unknowns, disagreement, or verified capacity. Carry eight concrete outcomes into the shared Master Plan.
