@@ -673,3 +673,7 @@ The development branch contains all eight modules, 48 lessons, 144 lesson checks
 ## Money Matters in Matrimony | Curriculum rebuild
 
 The author rejected the brief lesson format. Module 1 has been rewritten as six substantive lessons with worked cases and activities. Modules 2–8 and the full assessment alignment require editorial revision before release.
+
+## Money Matters in Matrimony | Instruction and disclosure
+
+Modules 1 and 2 contain expanded instruction, and all eight modules have opening readiness checks. Module 2 includes private financial disclosure, verification, and a household operating agreement.
