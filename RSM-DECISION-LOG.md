@@ -64,3 +64,7 @@ Right Side of Money courses should deliver substantially more value than their p
 ## Money Matters in Matrimony | Shared starting point and module outcomes
 
 Begin the course with individual money histories, stress reactions, and a dated financial baseline. Partners compare what is safe to share and choose an immediate action based on essentials, unknowns, disagreement, or verified capacity. Carry eight concrete outcomes into the shared Master Plan.
+
+## Money Matters in Matrimony | Professional course benchmark
+
+Benchmark instructional design against UCLA Extension’s Personal Financial Planning program and applied capstone. Use worked cases, calculations, practice with feedback and a complete financial plan as design references, without representing the couples course as a certification program.
