@@ -26,7 +26,7 @@
     #certificate input { margin: .5rem auto }
     .certificate-name { font-size: 1.5rem; font-weight: bold }
     @media print {
-      header, #status, #progress-text, #completion, #steps, #checkpoint, #certificate form { display: none }
+      header, #status, #progress-text, #student-tools, #completion, #steps, #checkpoint, #certificate form { display: none }
     }
   </style>
   <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.js"></script>
@@ -54,6 +54,7 @@
   <div id="payment"></div>
   <section id="course" hidden>
     <p id="progress-text"></p>
+    <p id="student-tools"><a href="tools.html">Calculators, readiness checks, scoreboard and Master Plan</a></p>
     <progress id="completion" max="57" value="0" aria-label="Course progress"></progress>
     <ol id="steps" aria-label="Course checkpoints"></ol>
     <article id="checkpoint"></article>
