@@ -681,3 +681,7 @@ Modules 1 and 2 contain expanded instruction, and all eight modules have opening
 ## Money Matters in Matrimony | Professional course benchmark
 
 The substantive lesson rebuild now covers Modules 1–3. Module 3 teaches the monthly baseline, pay-date cash gaps, account contributions, irregular expense funding, emergency reserves and the monthly close with step-by-step examples.
+
+## Money Matters in Matrimony | Full beginner-to-capstone review
+
+The beginner-to-capstone instructional rewrite now extends through all eight modules. The full owner review contains all 48 lessons, readiness checks, examples, exercises and exams. Paid enrollment remains closed.
