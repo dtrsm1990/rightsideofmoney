@@ -103,3 +103,7 @@ Evidence: 2337748.
 ## 2026-12-18 | Paperback cover generation
 
 - A synthetic full-wrap cover was rebuilt against a 41-page PDF treated as 42 print pages. Both artwork panels remained at original scale. A changed spine containing visible artwork was rejected. Exact-dimension output was stable on a repeat run. Dashboard integration and KDP acceptance are unverified.
+
+## 2026-12-20 | Generated audit download routing
+
+- Production metadata confirmed generated dashboard audits use the private manuscript bucket. Commit `4249ad6` routes those audit files to that bucket and retains the staging bucket for uploaded review documents. Dashboard script parsing and focused routing checks passed. Authenticated production browser acceptance remains pending.
