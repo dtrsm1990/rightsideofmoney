@@ -52,3 +52,7 @@
 ## Money Matters in Matrimony | Release handling
 
 Keep the full development preview and its answer key out of the production deployment. Export the reviewed content into a private inactive seed for the authenticated course. Keep the offer closed through staging and runtime verification.
+
+## Money Matters in Matrimony | Curriculum rebuild
+
+Instruction comes before grading. Each lesson must teach a usable idea, demonstrate it with a worked household example, and lead to a practical couples decision or exercise. Review for depth and coherence before activating paid checkout.
