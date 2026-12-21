@@ -99,6 +99,33 @@ function renderRoadmap(passedThrough) {
     row.append(button);
     list.append(row);
   });
+  const all = make("button", "View complete action roadmap");
+  all.type = "button";
+  all.disabled = passedThrough < 56;
+  all.addEventListener("click", () => {
+    const sheet = get("roadmap-sheet");
+    const heading = make("h2", "Marriage and Money Action Roadmap");
+    heading.tabIndex = -1;
+    const print = make("button", "Print complete roadmap");
+    print.type = "button";
+    print.addEventListener("click", () => printOnly("roadmap"));
+    sheet.replaceChildren(make("p", "Right Side of Money · Money Matters in Matrimony"), heading);
+    modulePlans.forEach(([title, actions], i) => {
+      const list = make("ol");
+      actions.forEach(action => {
+        const item = make("li", action);
+        item.append(make("p", "Owner: __________________  Due: __________________"),
+          make("p", "Evidence or next step: _______________________________________"));
+        list.append(item);
+      });
+      sheet.append(make("h3", "Module " + (i + 1) + " · " + title), list);
+    });
+    sheet.append(print);
+    heading.focus();
+  });
+  const row = make("li");
+  row.append(all);
+  list.append(row);
 }
 
 function showRoadmap(index, title, actions) {
