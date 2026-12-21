@@ -1,0 +1,16 @@
+--- a/index.ts
++++ b/index.ts
+@@ -44,1 +44,12 @@
+- const message=accessMessage(courses,site.origin,order.id,notification.recipient);
++ const message = order.course_ids.length === 1 && order.course_ids[0] === 'money-matters-matrimony'
++   ? {
++       subject: 'Your Money Matters in Matrimony course access is ready',
++       text: [
++         'Your payment has been confirmed.',
++         'Right Side of Money 8 Week Money Matters in Matrimony Course',
++         'Sign in at ' + site.origin + '/money-matters-matrimony/student.html using ' + notification.recipient + ' and the password you chose at registration.',
++         'Order: ' + order.id,
++         'Questions? Reply to info@rightsideofmoney.com.'
++       ].join('\n\n')
++     }
++   : accessMessage(courses,site.origin,order.id,notification.recipient);
