@@ -125,3 +125,7 @@ Verified the combined author review contains 14 quiz forms and 66 questions. The
 ## Money Matters in Matrimony | Shared starting point and module outcomes
 
 Verified the development bank begins with the guided partner assessment and embeds one practical outcome in the opening lesson of each of the eight modules, while retaining 57 sequenced checkpoints and 314 graded questions.
+
+## Money Matters in Matrimony | Professional course benchmark
+
+Checked Module 3’s six revised readings and verified that each retains its aligned case and three questions. Confirmed the preview retains 57 checkpoints and 314 graded questions. Verified the worked examples against the cited inputs.
