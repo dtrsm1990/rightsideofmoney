@@ -113,3 +113,7 @@ Evidence: 2337748.
 ## Money Matters in Matrimony | Complete preview verification
 
 Verified committed preview readback, 57 checkpoints and 314 unique questions with valid choices and explanations. Simulated every checkpoint with a failed attempt and a successful retake, including 49/50 denied on the final, persisted completion after reload and the initial activity guard. Checked generated inactive SQL seed structure and one-based answer conversion. Authenticated staging and browser layout remain unverified.
+
+## Money Matters in Matrimony | Curriculum rebuild
+
+Module 1 source verification found six expanded lessons and 18 aligned checks. The preview still contains 57 checkpoints and 314 graded questions. Curriculum quality review supersedes earlier numerical completion checks.
