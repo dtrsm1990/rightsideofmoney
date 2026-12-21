@@ -56,3 +56,7 @@ Keep the full development preview and its answer key out of the production deplo
 ## Money Matters in Matrimony | Curriculum rebuild
 
 Instruction comes before grading. Each lesson must teach a usable idea, demonstrate it with a worked household example, and lead to a practical couples decision or exercise. Review for depth and coherence before activating paid checkout.
+
+## Money Matters in Matrimony | Instruction and disclosure
+
+Right Side of Money courses should deliver substantially more value than their price. Each module teaches decision-making through worked cases and practical exercises. Opening readiness is non-graded. Graded feedback appears after submission. Couples keep disclosed financial information off-platform and can adapt activities if joint disclosure is unsafe.
