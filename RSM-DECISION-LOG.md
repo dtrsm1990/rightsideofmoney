@@ -68,3 +68,7 @@ Begin the course with individual money histories, stress reactions, and a dated 
 ## Money Matters in Matrimony | Professional course benchmark
 
 Benchmark instructional design against UCLA Extension’s Personal Financial Planning program and applied capstone. Use worked cases, calculations, practice with feedback and a complete financial plan as design references, without representing the couples course as a certification program.
+
+## Money Matters in Matrimony | Full beginner-to-capstone review
+
+Explain terms before asking learners to apply them. Build from disclosure and cash flow to credit, household decisions, protection, investing and a shared 90-day plan. Use original lesson prose, constructed household examples and source links for supporting financial guidance.
