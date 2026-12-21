@@ -41,3 +41,7 @@
 - Apply a consistent font, weight, point size, alignment, spacing, and capitalization at each heading level. Use title case and consistent body-margin alignment for subsections. List chapters and named front and back matter in the contents. Include subsection entries only when a deliberate book-wide contents design calls for them.
 - Place superscript callouts by cited prose and short footnotes at the bottom of the same page. Place table and chart source notes directly beneath the relevant display. Keep full references in the back matter. Verify every callout resolves, every data period is correct, and every source note stays with its table or chart.
 - Check the entire rendered PDF after content or layout changes, including contents destinations, page numbers, headings, margins, tables, glossary labels, and foreword signature placement. Resolve layout defects before requesting administrator approval. Use the existing private review workflow.
+
+## Money Matters in Matrimony | Production launch
+
+Approved public title: Money Matters in Matrimony: A Premarital Financial Course. Maintain manual Bluevine settlement verification and authenticated access. Keep the assessment bank behind the course database API.
