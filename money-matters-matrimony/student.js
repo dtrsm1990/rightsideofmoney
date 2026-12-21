@@ -11,6 +11,145 @@ const checkpoint = get("checkpoint");
 let sessionEpoch = 0;
 let requestEpoch = 0;
 
+const modulePlans = [
+  [
+    "Know your starting point",
+    [
+      "Exchange one money belief, one financial stress response, and one 90-day priority each.",
+      "Agree on one action, its owner, its due date, and how you’ll verify it.",
+      "Write down one unresolved difference and when you’ll revisit it."
+    ]
+  ],
+  [
+    "Verify what you each bring",
+    [
+      "Prepare a dated inventory of income, assets, debts, minimums, co-signed obligations, and family commitments.",
+      "Confirm anything that could affect a shared decision. Assign an owner and date to unknown amounts.",
+      "Schedule your recurring money meeting and agree on a joint spending approval rule."
+    ]
+  ],
+  [
+    "Set up your household money system",
+    [
+      "Make a dated cash calendar and identify the lowest expected balance before your next payday.",
+      "Agree on shared bill contributions, payment dates, and backup roles.",
+      "Name one irregular bill to fund and agree on a reserve floor."
+    ]
+  ],
+  [
+    "Put credit and debt on a plan",
+    [
+      "Check report entries, required payments, rates, and due dates.",
+      "Choose an affordable extra payment and document the payoff order.",
+      "Set a fallback if cash drops and a date to check actual balances."
+    ]
+  ],
+  [
+    "Plan your next household change",
+    [
+      "List your next major event, full expected costs, and cash due before each deadline.",
+      "Protect moving money, essential expenses, and your agreed reserve floor before committing.",
+      "Name the assumptions you’ll verify and one fallback if costs increase."
+    ]
+  ],
+  [
+    "Protect the household",
+    [
+      "Pick a loss your household could not easily absorb and review what protection you have.",
+      "Compare relevant coverage, limits, deductible, and available reserves.",
+      "Confirm one beneficiary or authorized backup arrangement and record the next review date."
+    ]
+  ],
+  [
+    "Assign each goal a timeline",
+    [
+      "List one near-term goal and one long-term goal, with their target, date, and dependable funding.",
+      "Compare the long-term projection with a lower-return or higher-cost scenario.",
+      "Assign someone to verify a retirement, fee, or beneficiary assumption."
+    ]
+  ],
+  [
+    "Put your 90-day plan to work",
+    [
+      "Gather your seven prior action plans and transfer the decisions that still apply to your Master Plan.",
+      "Choose one 90-day target, schedule check-ins, and assign an owner and backup.",
+      "Rehearse what you will do if income drops, then set the date for your next joint review."
+    ]
+  ]
+];
+
+function printOnly(id) {
+  document.body.dataset.printTarget = id;
+  window.print();
+}
+
+window.addEventListener("afterprint", () => {
+  delete document.body.dataset.printTarget;
+});
+
+function renderRoadmap(passedThrough) {
+  const list = get("roadmap-list");
+  list.replaceChildren();
+  modulePlans.forEach(([title, actions], i) => {
+    const row = make("li");
+    const button = make("button", "Module " + (i + 1) + " · " + title);
+    button.type = "button";
+    button.disabled = passedThrough < (i + 1) * 7;
+    button.addEventListener("click", () => showRoadmap(i, title, actions));
+    row.append(button);
+    list.append(row);
+  });
+  const all = make("button", "View complete action roadmap");
+  all.type = "button";
+  all.disabled = passedThrough < 56;
+  all.addEventListener("click", () => {
+    const sheet = get("roadmap-sheet");
+    const heading = make("h2", "Marriage and Money Action Roadmap");
+    heading.tabIndex = -1;
+    const print = make("button", "Print complete roadmap");
+    print.type = "button";
+    print.addEventListener("click", () => printOnly("roadmap"));
+    sheet.replaceChildren(make("p", "Right Side of Money · Money Matters in Matrimony"), heading);
+    modulePlans.forEach(([title, actions], i) => {
+      const list = make("ol");
+      actions.forEach(action => {
+        const item = make("li", action);
+        item.append(make("p", "Owner: __________________  Due: __________________"),
+          make("p", "Evidence or next step: _______________________________________"));
+        list.append(item);
+      });
+      sheet.append(make("h3", "Module " + (i + 1) + " · " + title), list);
+    });
+    sheet.append(print);
+    heading.focus();
+  });
+  const row = make("li");
+  row.append(all);
+  list.append(row);
+}
+
+function showRoadmap(index, title, actions) {
+  const sheet = get("roadmap-sheet");
+  const heading = make("h2", "Module " + (index + 1) + " Action Plan");
+  heading.tabIndex = -1;
+  const tasks = make("ol");
+  actions.forEach(action => {
+    const task = make("li", action);
+    task.append(make("p", "Owner: __________________  Due: __________________"));
+    task.append(make("p", "Evidence or next step: _______________________________________"));
+    tasks.append(task);
+  });
+  const print = make("button", "Print this action plan");
+  print.type = "button";
+  print.addEventListener("click", () => printOnly("roadmap"));
+  sheet.replaceChildren(make("p", "Right Side of Money · Money Matters in Matrimony"),
+    heading, make("h3", title), tasks,
+    make("p", "Next joint review: __________________"),
+    make("p", "Carry your decisions into the Marriage and Money Master Plan."),
+    print);
+  heading.focus();
+}
+
 function make(tag, text) {
   const element = document.createElement(tag);
   if (text !== undefined) element.textContent = text;
@@ -35,6 +174,7 @@ async function syncSession(session) {
   checkpoint.replaceChildren();
   get("certificate").replaceChildren();
   get("steps").replaceChildren();
+  get("roadmap-sheet").replaceChildren();
   signIn.hidden = Boolean(session);
   get("sign-out").hidden = !session;
   get("enroll").hidden = true;
@@ -59,7 +199,11 @@ async function syncSession(session) {
 function renderOverview(data) {
   const progress = get("completion");
   progress.value = data.passedThrough;
-  get("progress-text").textContent = data.passedThrough + " of 57 checkpoints complete";
+  get("progress-text").textContent = Math.floor(Math.min(data.passedThrough, 56) / 7) + " of 8 modules passed · " + data.passedThrough + " of 57 checkpoints complete";
+  const resume = get("resume-course");
+  resume.hidden = data.passedThrough >= 57;
+  resume.textContent = data.passedThrough === 0 ? "Start course" : "Resume course";
+  resume.onclick = () => loadStep(data, Math.min(data.passedThrough + 1, 57));
   const steps = get("steps");
   steps.replaceChildren();
   for (const step of data.steps) {
@@ -71,6 +215,7 @@ function renderOverview(data) {
     item.append(button);
     steps.append(item);
   }
+  renderRoadmap(data.passedThrough);
   renderCertificate(data);
 }
 
@@ -92,7 +237,7 @@ function renderCertificate(data) {
     event.preventDefault();
     if (!name.value.trim()) return;
     printedName.textContent = name.value.trim();
-    window.print();
+    printOnly("certificate");
   });
   certificate.append(make("h2", "Certificate of Completion"), printedName,
     make("p", "Money Matters in Matrimony"), make("p", "Right Side of Money"),
@@ -118,9 +263,22 @@ function renderStep(data, position, step, request) {
   const heading = make("h2", step.title);
   heading.tabIndex = -1;
   checkpoint.append(heading);
+  if (Array.isArray(step.body.readiness)) {
+    const readiness = make("section");
+    readiness.append(make("h3", "Opening readiness assessment"),
+      make("p", "Mark what you could confidently say today. Choose an unchecked item to focus on. These choices stay on this screen and are not graded."));
+    for (const item of step.body.readiness) {
+      const label = make("label");
+      const check = make("input");
+      check.type = "checkbox";
+      label.append(check, " " + item);
+      readiness.append(label);
+    }
+    checkpoint.append(readiness);
+  }
   for (const [key, title] of [["reading", "Lesson"], ["scenario", "Household scenario"], ["exercise", "Activity"]]) {
     if (typeof step.body[key] === "string" && step.body[key]) {
-      checkpoint.append(make("h3", title), make("p", step.body[key]));
+      checkpoint.append(make("h3", title), ...step.body[key].split("\n\n").map(paragraph => make("p", paragraph)));
     }
   }
   const form = make("form");
