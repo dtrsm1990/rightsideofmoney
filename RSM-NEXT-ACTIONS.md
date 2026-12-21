@@ -130,3 +130,7 @@ Evidence: 2337748.
 - Complete Modules 6–8, assessments for Modules 5–8, and the 50-question final. Review curriculum and calculations against primary financial education sources. Seed the reviewed release privately, keeping all paid answer keys server-side.
 - The available Supabase test project is inactive. Use active isolated staging to execute both migrations, then test confirmed registration, unpaid and revoked entitlement denial, exact price manual payment, ordered completion, cross-account isolation, and certificate retry behavior. Verify desktop, tablet and mobile in a browser.
 - Adapt the course access notifier for Matrimony's password sign-in instructions. The current notifier assumes legacy course codes. Verify the email in preview mode with a synthetic order. Confirm the approved Matrimony price, Bluevine payment link, and auth email redirect before enabling checkout.
+
+## Money Matters in Matrimony | Release work remaining
+
+The curriculum is complete. Use active isolated Supabase staging for both candidate migrations and the inactive seed, then run authenticated enrollment, payment, access denial, cross-account isolation, certificate and device checks. Validate the Matrimony-specific access email in preview mode. Confirm the retail price, Bluevine link and Auth redirect before enabling checkout. The available test project is inactive.
