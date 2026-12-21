@@ -117,3 +117,7 @@ Verified committed preview readback, 57 checkpoints and 314 unique questions wit
 ## Money Matters in Matrimony | Curriculum rebuild
 
 Module 1 source verification found six expanded lessons and 18 aligned checks. The preview still contains 57 checkpoints and 314 graded questions. Curriculum quality review supersedes earlier numerical completion checks.
+
+## Money Matters in Matrimony | Instruction and disclosure
+
+Verified the combined author review contains 14 quiz forms and 66 questions. The committed preview retains eight opening readiness checks and 314 graded questions.
