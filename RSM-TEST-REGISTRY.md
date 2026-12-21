@@ -107,3 +107,7 @@ Evidence: 2337748.
 ## 2026-12-20 | Generated audit download routing
 
 - Production metadata confirmed generated dashboard audits use the private manuscript bucket. Commit `4249ad6` routes those audit files to that bucket and retains the staging bucket for uploaded review documents. Dashboard script parsing and focused routing checks passed. Authenticated production browser acceptance remains pending.
+
+## Money Matters in Matrimony | Production launch
+
+Isolated synthetic SQL workflow verified $297 order, manual payment verification, cross-account denial, 57 checkpoints, 49/50 final rejection, certificate issuance, and revoked access denial. Production readback confirmed release 2 and offer enabled. No real payment, registration email, or client message was submitted during verification.
