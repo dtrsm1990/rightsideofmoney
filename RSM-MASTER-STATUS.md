@@ -667,3 +667,5 @@ Production Matrimony release 2 and the approved $297 offer were enabled. Website
 ## Money Matters in Matrimony | Public course information
 
 Added the dedicated course information page (`course-matrimony.html`, 53d8dc7). The Courses card links to it through Learn More and retains the direct enrollment link (3249d17).
+
+Matrimony course emblem: the uploaded PNG filename omits the duplicate-download suffix. Both public course pages now reference the exact repository image (5854a88, f1708a4).
