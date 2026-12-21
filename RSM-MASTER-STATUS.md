@@ -663,3 +663,7 @@ A workflow is COMPLETE only after code is deployed, evidence-backed acceptance t
 ## Money Matters in Matrimony | Production launch
 
 Production Matrimony release 2 and the approved $297 offer were enabled. Website enrollment link committed at aa66c5b; student roadmap at c7c1f3f; Course Enrollments update at 0b2b113. Notifier deployed as version 3.
+
+## Money Matters in Matrimony | Public course information
+
+Added the dedicated course information page (`course-matrimony.html`, 53d8dc7). The Courses card links to it through Learn More and retains the direct enrollment link (3249d17).
