@@ -12,7 +12,7 @@ fieldset{margin:1.2rem 0;border:1px solid var(--line);padding:1rem;border-radius
 button,.button{display:inline-block;border:2px solid var(--navy);border-radius:5px;background:var(--navy);color:white;padding:.65rem 1rem;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}.secondary{background:white;color:var(--navy)}button:hover,.button:hover{outline:2px solid #ad8129;outline-offset:2px}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
 progress{width:100%;accent-color:#a87513}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:.6rem;border-bottom:1px solid var(--line);vertical-align:top}.table-wrap{overflow-x:auto}.flag{border-left:4px solid #a97818;background:#fff6df;padding:.65rem 1rem}.small{font-size:.92rem}.footer{padding-bottom:2rem} [hidden]{display:none!important}
 @media(max-width:650px){.hero,.grid{grid-template-columns:1fr}.hero img{max-width:180px}th,td{padding:.35rem}}
-@media print{body{background:white;color:black;font-size:10pt}nav,header,.footer,#start,#flow,.no-print{display:none!important}main{padding:0}.wrap{width:100%}.panel{border:0;padding:0}.report-card{break-inside:avoid}a{color:black}}
+@media print{body{background:white;color:black;font-size:10pt}nav,header,.footer,#start,#flow,#report-gate,.no-print{display:none!important}main{padding:0}.wrap{width:100%}.panel{border:0;padding:0}.report-card{break-inside:avoid}a{color:black}}
 
 /* Right Side of Money assessment presentation */
 :root{--navy:#0d1f3c;--deep:#070f20;--gold:#e8b84b;--cream:#faf7f2;--ink:#243149;--line:#e7dfd0}
@@ -48,7 +48,7 @@ progress{display:block;margin-top:.45rem;height:.55rem;border:0;border-radius:10
 .course-next{background:#f1f4f9;border:1px solid #d8e0eb;border-radius:8px;margin-top:1.4rem;padding:1.1rem}
 @media(max-width:650px){.hero{grid-template-columns:1fr}.hero img{width:min(50vw,205px)}header{padding-bottom:3.5rem}main{margin-top:-1.25rem!important}th,td{padding:.45rem}}
 @media print{main{margin-top:0!important}.panel{box-shadow:none}.report-heading{background:white;color:black;border:0;padding:0}.report-heading p{color:black}thead{background:white;color:black}.report-card{background:white}}
-</style></head><body>
+#report-gate input{display:block;width:100%;max-width:34rem;padding:.75rem;margin:.3rem 0 1rem;border:1px solid #c7b18a;border-radius:6px;font:inherit}</style></head><body>
 <nav aria-label="Website"><div class="wrap"><a href="./index.html">Right Side of Money</a><a href="./quizzes.html">Free assessments</a></div></nav>
 <header><div class="wrap hero"><div><p class="gold">FREE COUPLES ASSESSMENT</p><h1>Money Matters in Matrimony</h1><p class="lead">Find out which financial decisions you can already make together, where your views differ, and what to work on next.</p><div class="hero-meta"><span>24 questions per partner</span><span>Individual or couples results</span><span>Printable action report</span></div></div><img src="./img/8-Week%20Money%20Matters%20Matrimony%20Emblem.png" alt="Money Matters in Matrimony course emblem" width="260" height="260"></div></header>
 <main class="wrap">
@@ -58,13 +58,21 @@ progress{display:block;margin-top:.45rem;height:.55rem;border:0;border-radius:10
 <label class="choice"><input required type="radio" name="stage" value="engaged"> Preparing for marriage</label>
 <label class="choice"><input required type="radio" name="stage" value="married"> Already married</label></fieldset>
 <fieldset><legend>Who is taking the assessment?</legend><label class="choice"><input required type="radio" name="mode" value="solo"> One partner now</label><label class="choice"><input required type="radio" name="mode" value="pair"> Both partners, one at a time</label></fieldset>
-<p>Your answers stay in this tab and clear if you reload or close it. No email, exact balances, or account details are requested. If discussing finances together could lead to pressure or retaliation, use the individual option. Share or print results only when you’re comfortable doing so.</p>
+<p>Your answers stay in this tab and clear if you reload or close it. First name and email are required to open the report. No exact balances or account details are requested. If discussing finances together could lead to pressure or retaliation, use the individual option. Share or print results only when you’re comfortable doing so.</p>
 <button>Start assessment</button>
 </form>
 <section id="flow" class="panel" hidden aria-labelledby="step-title">
 <h2 id="step-title" tabindex="-1"></h2><div id="progress-wrap"><label for="meter" id="progress-label"></label><progress id="meter" max="24" value="0"></progress></div>
 <p id="step-note"></p><form id="answers"><div id="items"></div><div class="actions"><button id="back" class="secondary" type="button">Back</button><button id="next">Continue</button></div></form>
 <button id="handoff" type="button" hidden>Start Partner 2</button></section>
+<form id="report-gate" class="panel" hidden aria-labelledby="gate-title">
+<h2 id="gate-title" tabindex="-1">Get your readiness report</h2>
+<p>Enter your first name and email to open the full printable report. Right Side of Money will send a short email with your next steps. Your individual responses and scores stay in this tab.</p>
+<label>First name <input name="first_name" type="text" autocomplete="given-name" maxlength="60" required></label>
+<label>Email address <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+<p class="small"><a href="./privacy.html">Privacy policy</a></p>
+<button>View my report</button>
+</form>
 <section id="report" hidden aria-labelledby="report-title"></section>
 </main><footer class="wrap footer"><small>Right Side of Money · Darrell and Nichelle Thompson · <a href="./privacy.html">Privacy policy</a></small></footer>
 <script>
@@ -156,7 +164,32 @@ get("answers").addEventListener("submit",e=>{e.preventDefault();if(!saveSection(
  if(partner===0&&mode==="pair"){
   get("items").replaceChildren();get("answers").hidden=true;get("progress-wrap").hidden=true;get("handoff").hidden=false;
   get("step-title").textContent="Pass the device to Partner 2";get("step-note").textContent="Partner 1’s answers are out of view. Partner 2 should answer independently. Both perspectives will appear in the shared report.";get("step-title").focus();return;
- }showReport();
+ }openReportGate();
+});
+function openReportGate(){
+ get("flow").hidden=true;get("items").replaceChildren();get("report-gate").hidden=false;get("gate-title").focus();
+}
+get("report-gate").addEventListener("submit",async event=>{
+ event.preventDefault();
+ const form=event.currentTarget, entries=new FormData(form);
+ const name=String(entries.get("first_name")??"").trim();
+ const email=String(entries.get("email")??"").trim();
+ if(!name||!email||!form.reportValidity())return;
+ const subject="Money Matters in Matrimony Assessment";
+ const course="https://rightsideofmoney.com/course-matrimony.html";
+ const body={service_id:"service_65dy311",template_id:"template_k1l3ysk",user_id:"gkDCipr-1PUVhTb5X",template_params:{
+  to_name:name.replace(/[<>&"]/g,""),to_email:email,quiz:subject,result:"Your readiness report is ready",score:"See your printable report",
+  tagline:"Your detailed report is on the assessment page. Print or save it while that tab is still open.",
+  breakdown:"<p>Your individual responses and scores remain in your browser.</p>",
+  next_steps:"<ol><li>Choose one action from your report.</li><li>Set a date to review it together.</li></ol>",
+  guides:'<p><a href="'+course+'">Explore Money Matters in Matrimony</a></p>'
+ }};
+ form.hidden=true;form.reset();showReport();
+ const notice=node("p","Sending your next-steps email…");notice.className="no-print";notice.setAttribute("role","status");get("report").firstElementChild.append(notice);
+ try{
+  const response=await fetch("https://api.emailjs.com/api/v1.0/email/send",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),keepalive:true});
+  notice.textContent=response.ok?"Your next-steps email was sent.":"Your report is ready here. The next-steps email could not be sent.";
+ }catch{notice.textContent="Your report is ready here. The next-steps email could not be sent.";}
 });
 get("handoff").onclick=()=>{partner=1;step=0;render();};
 </script></body></html>
