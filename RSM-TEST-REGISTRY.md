@@ -111,3 +111,7 @@ Evidence: 2337748.
 ## Money Matters in Matrimony | Production launch
 
 Isolated synthetic SQL workflow verified $297 order, manual payment verification, cross-account denial, 57 checkpoints, 49/50 final rejection, certificate issuance, and revoked access denial. Production readback confirmed release 2 and offer enabled. No real payment, registration email, or client message was submitted during verification.
+
+## 2026-12-22 | Manuscript alert deduplication
+
+Production readback confirmed monitor v7 matches the deployed source. A read-only incident check found one stale processing run and five successful prior sends for its unchanged progress timestamp. No monitor invocation or test email was triggered. Delivery behavior on the next scheduled cycle remains unobserved.
