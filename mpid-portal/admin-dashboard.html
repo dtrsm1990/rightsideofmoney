@@ -162,6 +162,8 @@
 <label style="display:flex;gap:10px;align-items:center"><input type="checkbox" name="rsmHolidayCourse" value="um" style="width:auto">3-Day Introduction to Understanding Money</label>
 <label style="display:flex;gap:10px;align-items:center"><input type="checkbox" name="rsmHolidayCourse" value="c3d" style="width:auto">3-Day Financial Clarity Challenge</label>
 <label style="display:flex;gap:10px;align-items:center"><input type="checkbox" name="rsmHolidayCourse" value="inv" style="width:auto">3-Day Introduction to Investing</label>
+<label style="display:flex;gap:10px;align-items:center"><input type="checkbox" name="rsmHolidayCourse" value="money-matters-matrimony" data-checkout-only disabled style="width:auto">Money Matters in Matrimony: A Premarital Financial Course ($297)</label>
+<p class="note">Matrimony enrollments start through the course checkout. Use Review Bluevine payment when the order appears above.</p>
 </fieldset><p id="rsmCourseExpected" class="note" aria-live="polite">Select one course or two different courses.</p>
 <div class="grid"><div><label for="rsmCoursePaid">Amount actually paid (USD)</label><input id="rsmCoursePaid" type="number" min="0" step="0.01" required inputmode="decimal"></div><div><label for="rsmCourseReference">Bluevine transaction reference</label><input id="rsmCourseReference" required minlength="6" maxlength="200" autocomplete="off"></div></div>
 <label style="display:flex;gap:10px;align-items:flex-start"><input id="rsmCourseVerified" type="checkbox" required style="width:auto;margin-top:5px">I verified this successful transaction in Bluevine and matched the buyer, amount, and selected courses.</label>
@@ -2563,7 +2565,7 @@ function clearSelectedOrder(){
  const form=get('rsmCoursePurchaseForm');
  form.reset();form.dataset.dirty='false';
  for(const id of ['rsmCourseBuyer','rsmCourseStudent'])get(id).readOnly=false;
- document.querySelectorAll('[name="rsmHolidayCourse"]').forEach(box=>{box.disabled=false;});
+ document.querySelectorAll('[name="rsmHolidayCourse"]').forEach(box=>{box.disabled=box.hasAttribute('data-checkout-only');});
  get('rsmCourseExpected').textContent='Select one course or two different courses.';
  get('rsmCourseCancelOrder').hidden=true;
 }
