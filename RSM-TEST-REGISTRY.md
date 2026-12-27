@@ -115,3 +115,7 @@ Isolated synthetic SQL workflow verified $297 order, manual payment verification
 ## 2026-12-22 | Manuscript alert deduplication
 
 Production readback confirmed monitor v7 matches the deployed source. A read-only incident check found one stale processing run and five successful prior sends for its unchanged progress timestamp. No monitor invocation or test email was triggered. Delivery behavior on the next scheduled cycle remains unobserved.
+
+## 2026-12-26 | Matrimony enrollment visibility
+
+- Production had zero Matrimony checkout orders at inspection. Dashboard commit `3deacdc` displays the $297 course in the enrollment form and selects it for existing Matrimony checkout orders. Manual holiday purchase options and Bluevine verification remain unchanged. Inline script syntax and order-to-selector mapping checked. No purchase, payment or email submitted.
