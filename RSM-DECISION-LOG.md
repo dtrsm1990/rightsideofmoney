@@ -53,3 +53,7 @@ Keep Book Reviews separate from publishing and course operations. Retain manual 
 ## 2026-12-30 | Book Reviews QA restoration and validation
 
 Keep registration blocked until verified-email behavior and account isolation are approved. Review notices require independent database and runtime enablement, and release remains human-approved. The deterministic evaluator is restricted to an exact synthetic fixture and does not establish general manuscript evaluation. Review publication, real payments, external processing and outbound messages retain separate authorization.
+
+## 2026-12-30 | Book Reviews commercial deliverables QA
+
+Keep the exact-fixture QA path available. Enable the general evaluation adapter only with an approved, network-isolated local evaluator and professional review of the exact evidence and draft. Treat tier specifications as staged. Keep scorecards and manuscript excerpts out of public review PDFs. Elite companion delivery must bind the second attachment to the same approved version before activation.
