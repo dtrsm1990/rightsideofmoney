@@ -49,3 +49,7 @@ Approved public title: Money Matters in Matrimony: A Premarital Financial Course
 ## 2026-12-30 | Book Review Services candidate
 
 Keep Book Reviews separate from publishing and course operations. Retain manual Bluevine verification, exact-version professional approval, private delivery and explicit author consent before public release. Treat turnaround, word limits, revision terms and scored recognition as proposals pending administrator approval. All activation switches remain off.
+
+## 2026-12-30 | Book Reviews QA restoration and validation
+
+Keep registration blocked until verified-email behavior and account isolation are approved. Review notices require independent database and runtime enablement, and release remains human-approved. The deterministic evaluator is restricted to an exact synthetic fixture and does not establish general manuscript evaluation. Review publication, real payments, external processing and outbound messages retain separate authorization.
