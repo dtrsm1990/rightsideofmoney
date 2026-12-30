@@ -681,3 +681,7 @@ The Book Review Services candidate is staged on `book-review-services-qa`. The w
 ## 2026-12-30 | Book Reviews QA restoration and validation
 
 The isolated Book Reviews project was restored to ACTIVE_HEALTHY through the resume operation with no plan change requested. Four review migrations were applied to QA only. Candidate branches include guarded email-verification registration, deterministic synthetic manuscript evaluation with report rendering, and a disabled notification outbox. Production operation was untouched.
+
+## 2026-12-30 | Book Reviews commercial deliverables QA
+
+The private QA candidate adds a genre-aware evaluation adapter, six differentiated deliverable specifications, and separate branded public-review and confidential-assessment PDF renderers. One-page and seven-page administrator samples were saved. The local adapter was exercised against longer synthetic material using controlled evaluator responses. The trusted model runtime and authenticated QA acceptance remain open. Review flags in isolated QA are all off.
