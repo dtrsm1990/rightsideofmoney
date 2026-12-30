@@ -140,3 +140,7 @@ Use the staged HTTP acceptance harness with authorized synthetic author, outside
 ## 2026-12-30 | Book Reviews commercial deliverables QA
 
 Provision a trusted offline evaluator and isolated worker credentials plus verified synthetic owner, administrator and unrelated customer sessions in a runner that can reach QA Auth and Storage. Validate independent model responses on longer distinct manuscripts, finish version-bound Elite companion delivery, and execute the synthetic authenticated workflow once with all outbound notifications disabled. Production release remains a separate decision.
+
+## 2026-12-30 | Book Reviews commercial quality refinement
+
+Provision an approved local evaluator and isolated synthetic customer, administrator, unrelated-customer and trusted worker identities. Run live editorial and authenticated QA tests, including both Elite assets, stale version and missing companion denials. Complete runtime treatment of partially scored assessments, approved reviewer identity and approval metadata, and approved copy-ready customer delivery. Extend the pinned brand asset to any certificate or external promotional template before use.
