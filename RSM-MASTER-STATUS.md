@@ -673,3 +673,7 @@ Matrimony course emblem: the uploaded PNG filename omits the duplicate-download 
 ## 2026-12-22 | Manuscript alert deduplication
 
 Operations monitor v7 is active in production. It suppresses repeat manuscript-stuck alerts for an unchanged incident and filters isolated test, completed-project, archived-source, and same-source superseded runs. One stalled background run was identified after the current manuscript had already been released. No manuscript jobs or records were changed.
+
+## 2026-12-30 | Book Review Services candidate
+
+The Book Review Services candidate is staged on `book-review-services-qa`. The website, review library, authorized detail view and Command Center tab are in public candidate commit `9b34a2c`. Review-specific database controls, trusted QA runner, assessment rubric, evidence-backed report renderer and synthetic samples are staged privately. No production activation or client-record changes.
