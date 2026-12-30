@@ -49,24 +49,28 @@ window.initRsmBookReviewAdmin = (host, db, requireAdmin) => {
           });
         }
         if(o.report_path){
-          const b=add(row,'button','Download private report');b.type='button';
-          b.onclick=async()=>{
-            try{
-              await requireAdmin();
-              const {data,error}=await db.storage.from('rsm-review-reports').createSignedUrl(o.report_path,60,{download:true});
-              if(error)throw error;
-              location.href=data.signedUrl;
-            }catch(error){notice.textContent=error.message;}
-          };
+          const files = [['Download private report',o.report_path]];
+          if(o.service==='elite') files.push(['Download Elite companion',o.report_path.replace(/\.pdf$/,'-companion.pdf')]);
+          for(const [label,path] of files){
+            const b=add(row,'button',label);b.type='button';
+            b.onclick=async()=>{
+              try{
+                await requireAdmin();
+                const {data,error}=await db.storage.from('rsm-review-reports').createSignedUrl(path,60,{download:true});
+                if(error)throw error;
+                location.href=data.signedUrl;
+              }catch(error){notice.textContent=error.message;}
+            };
+          }
         }
         if(o.state==='review'){
           action('Approve exact version',async()=>{
-            if(!confirm('Confirm professional human review of this exact report and all proposed public text.')) return;
+            if(!confirm('Confirm professional human review of this exact report, any Elite companion, and all proposed public text.')) return;
             const relationship=o.is_public?prompt('Enter the accurate RSM publisher relationship disclosure'):null;
             if(!o.is_public||relationship?.trim()) await api('approve',{id:o.id,version:o.version,relationship});
           });
           if(o.is_public)action('Approve and recognize professional review',async()=>{
-            if(confirm('Confirm the exact deliverable was professionally reviewed.')){
+            if(confirm('Confirm the exact deliverables, including any Elite companion, were professionally reviewed.')){
               const relationship=prompt('Enter the accurate RSM publisher relationship disclosure');
               if(relationship?.trim())await api('approve',{id:o.id,version:o.version,recognition:'professionally_reviewed',relationship:relationship.trim()});
             }

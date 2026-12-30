@@ -75,6 +75,14 @@
           const {data,error} = await db.storage.from('rsm-review-reports').createSignedUrl(order.report_path,60,{download:true});
           if (error) message(error.message); else location.href = data.signedUrl;
         };
+        if (await rpc('rsm_review_has_companion', {p_name: order.report_path}).catch(() => false)) {
+          const companion = put(row, 'button', 'Download confidential Elite assessment');
+          companion.onclick = async () => {
+            const path = order.report_path.replace(/\.pdf$/, '-companion.pdf');
+            const {data,error} = await db.storage.from('rsm-review-reports').createSignedUrl(path,60,{download:true});
+            if (error) message(error.message); else location.href = data.signedUrl;
+          };
+        }
         if (order.public_eligible) {
           for (const allow of [true,false]) {
             const consent = put(row,'button',allow?'Authorize public review':'Withdraw publication permission');
