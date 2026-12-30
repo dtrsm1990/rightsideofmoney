@@ -127,3 +127,7 @@ Staged browser scripts passed syntax checks. A synthetic UI harness verified the
 ## 2026-12-30 | Book Reviews QA restoration and validation
 
 Rendered and visually inspected a two-page synthetic report with ten grounded findings. Seven local negative cases rejected obsolete digest, invented excerpt, wrong locator, out-of-range score, invented promotional text, word-limit violation and a substituted manuscript. Disabled and empty-claim notifier tests made no provider calls. QA rollback tests checked missing source/report, cross-account visibility, wrong payment, unapproved delivery, exclusive claims and disabled notifications. Final QA readback confirmed zero orders, zero notices, all four switches off, and approval/delivery storage guards installed. This was not an authenticated HTTP storage round trip.
+
+## 2026-12-30 | Book Reviews commercial deliverables QA
+
+Local controlled-response checks processed 20,284 fiction, 21,393 memoir and 19,954 practical nonfiction words across 451 source locations each. Invented source quotations were rejected. Checked all six tier contracts, extracted PDF content and Letter geometry, and visually inspected both sample covers. Isolated QA SQL readback confirmed all four switches off. No live model, authenticated upload, delivery, publication or consent withdrawal was exercised.
