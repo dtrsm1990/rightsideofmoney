@@ -119,3 +119,7 @@ Production readback confirmed monitor v7 matches the deployed source. A read-onl
 ## 2026-12-26 | Matrimony enrollment visibility
 
 - Production had zero Matrimony checkout orders at inspection. Dashboard commit `3deacdc` displays the $297 course in the enrollment form and selects it for existing Matrimony checkout orders. Manual holiday purchase options and Bluevine verification remain unchanged. Inline script syntax and order-to-selector mapping checked. No purchase, payment or email submitted.
+
+## 2026-12-30 | Book Review Services candidate
+
+Staged browser scripts passed syntax checks. A synthetic UI harness verified the administrator payment reference and exact cents mapping, the authorization call before RPC, and that unconfigured public intake makes no service requests. The isolated Supabase project reported INACTIVE and rejected a read-only query. Schema execution, report runtime and authenticated end-to-end acceptance are unverified. No payment, email or client manuscript was used.
