@@ -123,3 +123,7 @@ Production readback confirmed monitor v7 matches the deployed source. A read-onl
 ## 2026-12-30 | Book Review Services candidate
 
 Staged browser scripts passed syntax checks. A synthetic UI harness verified the administrator payment reference and exact cents mapping, the authorization call before RPC, and that unconfigured public intake makes no service requests. The isolated Supabase project reported INACTIVE and rejected a read-only query. Schema execution, report runtime and authenticated end-to-end acceptance are unverified. No payment, email or client manuscript was used.
+
+## 2026-12-30 | Book Reviews QA restoration and validation
+
+Rendered and visually inspected a two-page synthetic report with ten grounded findings. Seven local negative cases rejected obsolete digest, invented excerpt, wrong locator, out-of-range score, invented promotional text, word-limit violation and a substituted manuscript. Disabled and empty-claim notifier tests made no provider calls. QA rollback tests checked missing source/report, cross-account visibility, wrong payment, unapproved delivery, exclusive claims and disabled notifications. Final QA readback confirmed zero orders, zero notices, all four switches off, and approval/delivery storage guards installed. This was not an authenticated HTTP storage round trip.
