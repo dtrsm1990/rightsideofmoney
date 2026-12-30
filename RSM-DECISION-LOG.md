@@ -57,3 +57,7 @@ Keep registration blocked until verified-email behavior and account isolation ar
 ## 2026-12-30 | Book Reviews commercial deliverables QA
 
 Keep the exact-fixture QA path available. Enable the general evaluation adapter only with an approved, network-isolated local evaluator and professional review of the exact evidence and draft. Treat tier specifications as staged. Keep scorecards and manuscript excerpts out of public review PDFs. Elite companion delivery must bind the second attachment to the same approved version before activation.
+
+## 2026-12-30 | Book Reviews commercial quality refinement
+
+Pin the supplied logo digest in the private renderer and use the identical image on review pages and recognition previews. Withhold the overall score and recognition when layout quality cannot be assessed. Keep professional approval and publication consent mandatory. Existing pricing stays in place.
