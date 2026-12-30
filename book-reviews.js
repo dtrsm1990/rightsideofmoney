@@ -47,6 +47,8 @@
     return;
   }
   const login = document.getElementById('review-login');
+  const registration = document.getElementById('review-register');
+  const registrationEnabled = config.registrationEnabled === true && config.emailVerificationRequired === true;
   const intake = document.getElementById('review-intake');
   const orders = document.getElementById('review-orders');
   let catalog, request;
@@ -54,6 +56,7 @@
   async function refresh() {
     const {data:{session}} = await db.auth.getSession();
     login.hidden = Boolean(session);
+    registration.hidden = Boolean(session) || !registrationEnabled;
     intake.hidden = !session || !catalog.intake || !config.terms?.version;
     orders.replaceChildren();
     if (!session) return;
@@ -91,6 +94,26 @@
     login.reset();
     if (result.error) return message('Sign-in failed.');
     await refresh().catch(error => message(error.message));
+  };
+  registration.onsubmit = async e => {
+    e.preventDefault();
+    if (!registrationEnabled) return;
+    const button = registration.querySelector('button');
+    button.disabled = true;
+    try {
+      const fd = new FormData(registration);
+      const redirect = new URL('./book-reviews.html',location.href);
+      const {data,error} = await db.auth.signUp({email:fd.get('email'),password:fd.get('password'),
+        options:{emailRedirectTo:redirect.href}});
+      if(error) throw error;
+      if(data.session){
+        await db.auth.signOut();
+        throw Error('Registration is unavailable until email verification is enforced.');
+      }
+      registration.reset();
+      message('If this address can register, check your inbox for the confirmation link.');
+    } catch(error) { message('Account creation could not be completed. Please try again later.'); }
+    finally {button.disabled=false;}
   };
   intake.onsubmit = async e => {
     e.preventDefault();
