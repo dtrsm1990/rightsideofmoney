@@ -136,3 +136,7 @@ Restore or designate an accessible isolated review QA project with outgoing inte
 ## 2026-12-30 | Book Reviews QA restoration and validation
 
 Use the staged HTTP acceptance harness with authorized synthetic author, outsider and administrator sessions plus the isolated trusted-worker credential. Run only with QA fixture flags and notifications disabled. Finish proof of authenticated upload, delivery/download, consent withdrawal and optional publication. General manuscript evaluation, signup confirmation delivery and provider notification delivery still require isolated validation and separate authorization.
+
+## 2026-12-30 | Book Reviews commercial deliverables QA
+
+Provision a trusted offline evaluator and isolated worker credentials plus verified synthetic owner, administrator and unrelated customer sessions in a runner that can reach QA Auth and Storage. Validate independent model responses on longer distinct manuscripts, finish version-bound Elite companion delivery, and execute the synthetic authenticated workflow once with all outbound notifications disabled. Production release remains a separate decision.
