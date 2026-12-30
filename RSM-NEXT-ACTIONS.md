@@ -132,3 +132,7 @@ Monitor the first real Matrimony enrollment for confirmation-email delivery and 
 ## 2026-12-30 | Book Review Services candidate
 
 Restore or designate an accessible isolated review QA project with outgoing integrations disabled. Apply the private review migrations and test authenticated intake, payment, report receipt, exact-version approval, consent, public release and revocation with synthetic material. Validate the private Python runtime, durable execution and notification integration. Obtain separate approvals for final service terms, scored recognition, processing and production activation. Maurice's final production remains first priority.
+
+## 2026-12-30 | Book Reviews QA restoration and validation
+
+Use the staged HTTP acceptance harness with authorized synthetic author, outsider and administrator sessions plus the isolated trusted-worker credential. Run only with QA fixture flags and notifications disabled. Finish proof of authenticated upload, delivery/download, consent withdrawal and optional publication. General manuscript evaluation, signup confirmation delivery and provider notification delivery still require isolated validation and separate authorization.
