@@ -677,3 +677,7 @@ Operations monitor v7 is active in production. It suppresses repeat manuscript-s
 ## 2026-12-30 | Book Review Services candidate
 
 The Book Review Services candidate is staged on `book-review-services-qa`. The website, review library, authorized detail view and Command Center tab are in public candidate commit `9b34a2c`. Review-specific database controls, trusted QA runner, assessment rubric, evidence-backed report renderer and synthetic samples are staged privately. No production activation or client-record changes.
+
+## 2026-12-30 | Book Reviews QA restoration and validation
+
+The isolated Book Reviews project was restored to ACTIVE_HEALTHY through the resume operation with no plan change requested. Four review migrations were applied to QA only. Candidate branches include guarded email-verification registration, deterministic synthetic manuscript evaluation with report rendering, and a disabled notification outbox. Production operation was untouched.
