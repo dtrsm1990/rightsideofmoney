@@ -128,3 +128,7 @@ Evidence: 2337748.
 ## Money Matters in Matrimony | Production launch
 
 Monitor the first real Matrimony enrollment for confirmation-email delivery and verify the Course Enrollments order against Bluevine before granting access. Install the approved standalone course emblem when its attachment bytes are available.
+
+## 2026-12-30 | Book Review Services candidate
+
+Restore or designate an accessible isolated review QA project with outgoing integrations disabled. Apply the private review migrations and test authenticated intake, payment, report receipt, exact-version approval, consent, public release and revocation with synthetic material. Validate the private Python runtime, durable execution and notification integration. Obtain separate approvals for final service terms, scored recognition, processing and production activation. Maurice's final production remains first priority.
