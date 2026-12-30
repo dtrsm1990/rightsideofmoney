@@ -45,3 +45,7 @@
 ## Money Matters in Matrimony | Production launch
 
 Approved public title: Money Matters in Matrimony: A Premarital Financial Course. Maintain manual Bluevine settlement verification and authenticated access. Keep the assessment bank behind the course database API.
+
+## 2026-12-30 | Book Review Services candidate
+
+Keep Book Reviews separate from publishing and course operations. Retain manual Bluevine verification, exact-version professional approval, private delivery and explicit author consent before public release. Treat turnaround, word limits, revision terms and scored recognition as proposals pending administrator approval. All activation switches remain off.
