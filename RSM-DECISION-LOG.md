@@ -61,3 +61,7 @@ Keep the exact-fixture QA path available. Enable the general evaluation adapter 
 ## 2026-12-30 | Book Reviews commercial quality refinement
 
 Pin the supplied logo digest in the private renderer and use the identical image on review pages and recognition previews. Withhold the overall score and recognition when layout quality cannot be assessed. Keep professional approval and publication consent mandatory. Existing pricing stays in place.
+
+## 2026-12-30 | Book Reviews final-corrections QA
+
+Use the native-resolution background-only logo derivative. Keep the original as master. The synthetic long source is a coverage fixture whose repeated examples limit its value for independent model quality calibration. Do not release a partial numeric total or award scored recognition on unsupported criteria.
