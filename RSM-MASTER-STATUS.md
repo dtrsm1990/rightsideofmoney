@@ -689,3 +689,7 @@ The private QA candidate adds a genre-aware evaluation adapter, six differentiat
 ## 2026-12-30 | Book Reviews commercial quality refinement
 
 Revised samples use the exact supplied brand image. Candidate heads are public 43c39a8 and private 917b731. Elite version-linked companion controls are installed in isolated QA. No production deployment or activation.
+
+## 2026-12-30 | Book Reviews final-corrections QA
+
+Final-corrections QA candidates are website 2367245 and private engine 85897ed. The original artwork is retained and its transparent derivative is staged on review pages and recognition previews. The core report layouts were retained. Named approval, partial scoring and approved text controls are installed in isolated QA.
