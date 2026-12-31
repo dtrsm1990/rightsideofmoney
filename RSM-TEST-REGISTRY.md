@@ -135,3 +135,7 @@ Local controlled-response checks processed 20,284 fiction, 21,393 memoir and 19,
 ## 2026-12-30 | Book Reviews commercial quality refinement
 
 Visually inspected every page of the one-page editorial review and seven-page assessment. Checked 30 distinct excerpts against three source chapters, score arithmetic and the exact promotional excerpt. Controlled regression checks covered longer fiction, memoir and practical nonfiction, including invented, repeated and rejected-relevance evidence. Browser script syntax passed. QA readback confirmed the Elite trigger is installed and all four switches are off. No authenticated storage round trip or independent model run occurred.
+
+## 2026-12-30 | Book Reviews final-corrections QA
+
+Viewed the transparent logo against navy, white and dark backgrounds. Checked one editorial PDF and six assessment pages, logo alpha on each page and the exact excerpt in the matching text file. Reviewed the existing 19,954-word practical nonfiction fixture across 451 paragraphs and verified 360 numbered examples share one normalized text. Findings were editorially prepared for the specimen. QA SQL rollback verified partial totals are withheld and copy retrieval rejects stale versions and unrelated owners. QA switches remain off.
