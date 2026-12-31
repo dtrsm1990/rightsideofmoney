@@ -15,7 +15,13 @@ window.initRsmBookReviewAdmin = (host, db, requireAdmin) => {
   const results=add(host,'div','');
   const api=async(action,data={})=>{
     await requireAdmin();
-    const {data:result,error}=await db.rpc('rsm_review_admin',{p_action:action,p_data:data});
+    const name=action==='approve'?'rsm_review_approve_named':'rsm_review_admin';
+    if(action==='approve'){
+      const reviewer_name=prompt('Professional reviewer name for this exact version');
+      if(!reviewer_name?.trim())return;
+      data={...data,reviewer_name:reviewer_name.trim()};
+    }
+    const {data:result,error}=await db.rpc(name,action==='approve'?{p_data:data}:{p_action:action,p_data:data});
     if(error)throw error;
     return result;
   };
