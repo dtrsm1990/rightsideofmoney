@@ -697,3 +697,7 @@ Final-corrections QA candidates are website 2367245 and private engine 85897ed. 
 ## 2026-12-30 | Book Reviews final technical acceptance
 
 The final-PDF gate is installed in isolated QA. Private candidate 903b4d7 preserves the previously accepted design and binds a fresh PDF and Elite companion to named professional approval of the exact version. Website candidate remains 2367245. Full technical acceptance remains open.
+
+## 2026-12-30 | Book Reviews native QA host assessment
+
+Host review identified an Apple M5 MacBook Air with 16 GB unified memory, macOS 26.5.1 and 213 GiB available. Hardware is a candidate for local evaluation. The managed Work runner has no proven QA data-plane connectivity or installed evaluator. Website 2367245 and private engine 903b4d7 remain the functional checkpoints.
