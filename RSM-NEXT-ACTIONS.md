@@ -152,3 +152,7 @@ Provide a trusted runtime that can reach isolated QA Auth and private Storage wi
 ## 2026-12-30 | Book Reviews final technical acceptance
 
 Assign a trusted QA host with network access to the isolated project's Auth, REST and Storage. Provision the approved offline evaluator executable and inject the existing verified synthetic owner, unrelated user and administrator sessions plus a QA-only worker credential via host secrets. Run the integrated Elite acceptance and independent three-genre evaluations. Disable all four QA flags in cleanup and preserve the rollout gate pending explicit production authorization.
+
+## 2026-12-30 | Book Reviews native QA host assessment
+
+Run one secret-free native Terminal Auth, REST and Storage probe. Install the approved local-only model runtime and validate its JSON adapter and performance against the existing 180-second inference timeout and 15-minute worker lease. Retrieve existing authorized QA credentials through the administrator's native secret store and verify identities. After preflight, complete the three-genre model and authenticated Elite runs. Keep QA switches off between runs.
