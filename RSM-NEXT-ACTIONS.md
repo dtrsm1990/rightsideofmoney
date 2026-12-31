@@ -148,3 +148,7 @@ Provision an approved local evaluator and isolated synthetic customer, administr
 ## 2026-12-30 | Book Reviews final-corrections QA
 
 Provide a trusted runtime that can reach isolated QA Auth and private Storage with authorized synthetic roles. Run independent editorial model evaluation on the longer synthetic manuscripts and verify authenticated upload, retry, exact-version companion download and delivery through a real session. Validate approved PDF reviewer metadata separately from the approved text endpoint. Extend the authorized logo to external promotional materials as they are prepared. Production activation remains prohibited.
+
+## 2026-12-30 | Book Reviews final technical acceptance
+
+Assign a trusted QA host with network access to the isolated project's Auth, REST and Storage. Provision the approved offline evaluator executable and inject the existing verified synthetic owner, unrelated user and administrator sessions plus a QA-only worker credential via host secrets. Run the integrated Elite acceptance and independent three-genre evaluations. Disable all four QA flags in cleanup and preserve the rollout gate pending explicit production authorization.
