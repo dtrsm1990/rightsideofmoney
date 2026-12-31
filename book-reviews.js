@@ -84,6 +84,24 @@
           };
         }
         if (order.public_eligible) {
+          const copy = put(row, 'button', 'Download approved editorial review text');
+          copy.onclick = async () => {
+            try {
+              const data = await rpc('rsm_review_download_copy', {p_order_id:order.id,p_version:order.version});
+              if (!data) { message('Approved text is unavailable for this version.'); return; }
+              const draft = ['RSM Publishing Services | rightsideofmoney.com',
+                data.title + ' by ' + data.author, 'Professional reviewer: ' + data.reviewer,
+                'Approved ' + data.approved_at.slice(0,10) + ' | ' + data.reference,
+                data.review, 'Promotional excerpts\n' + data.excerpts.filter(Boolean).join('\n'),
+                'Paid editorial engagement. Publisher relationship: ' + data.publisher_relationship + '.'
+                  + (data.ai_assisted ? ' AI-assisted drafting with professional human approval.' : '')
+              ].join('\n\n');
+              const url = URL.createObjectURL(new Blob([draft], {type:'text/plain;charset=utf-8'}));
+              const link = document.createElement('a');
+              link.href=url; link.download=data.reference+'.txt'; link.click();
+              setTimeout(() => URL.revokeObjectURL(url),1000);
+            } catch(error) { message(error.message); }
+          };
           for (const allow of [true,false]) {
             const consent = put(row,'button',allow?'Authorize public review':'Withdraw publication permission');
             consent.onclick = async () => {
