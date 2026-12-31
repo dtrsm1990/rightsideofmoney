@@ -65,3 +65,7 @@ Pin the supplied logo digest in the private renderer and use the identical image
 ## 2026-12-30 | Book Reviews final-corrections QA
 
 Use the native-resolution background-only logo derivative. Keep the original as master. The synthetic long source is a coverage fixture whose repeated examples limit its value for independent model quality calibration. Do not release a partial numeric total or award scored recognition on unsupported criteria.
+
+## 2026-12-30 | Book Reviews final technical acceptance
+
+Do not route Book Reviews to the live paid publishing editor. The isolated publishing editor uses synthetic mock output and does not establish real model evaluation. Use a separately authorized, no-cost offline evaluator and keep the final-PDF gate in place.
