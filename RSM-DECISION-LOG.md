@@ -69,3 +69,7 @@ Use the native-resolution background-only logo derivative. Keep the original as 
 ## 2026-12-30 | Book Reviews final technical acceptance
 
 Do not route Book Reviews to the live paid publishing editor. The isolated publishing editor uses synthetic mock output and does not establish real model evaluation. Use a separately authorized, no-cost offline evaluator and keep the final-PDF gate in place.
+
+## 2026-12-30 | Book Reviews native QA host assessment
+
+Use the Mac as a candidate native Terminal host after a no-secret connectivity check. Keep model inference local to loopback using a no-cost quantized model and the existing JSON evaluator contract. Reuse verified synthetic accounts through native secret handling. Avoid changes to the Work sandbox, production, keys and notification settings.
