@@ -144,3 +144,7 @@ Provision a trusted offline evaluator and isolated worker credentials plus verif
 ## 2026-12-30 | Book Reviews commercial quality refinement
 
 Provision an approved local evaluator and isolated synthetic customer, administrator, unrelated-customer and trusted worker identities. Run live editorial and authenticated QA tests, including both Elite assets, stale version and missing companion denials. Complete runtime treatment of partially scored assessments, approved reviewer identity and approval metadata, and approved copy-ready customer delivery. Extend the pinned brand asset to any certificate or external promotional template before use.
+
+## 2026-12-30 | Book Reviews final-corrections QA
+
+Provide a trusted runtime that can reach isolated QA Auth and private Storage with authorized synthetic roles. Run independent editorial model evaluation on the longer synthetic manuscripts and verify authenticated upload, retry, exact-version companion download and delivery through a real session. Validate approved PDF reviewer metadata separately from the approved text endpoint. Extend the authorized logo to external promotional materials as they are prepared. Production activation remains prohibited.
