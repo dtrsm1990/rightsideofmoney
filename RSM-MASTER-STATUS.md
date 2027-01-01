@@ -709,3 +709,7 @@ The Apple M5 Mac remains the candidate native QA host. No Ollama installation, l
 ## 2026-12-31 | Book Reviews managed execution assessment
 
 Managed execution assessment completed. Isolated Supabase remains healthy with all QA switches off. Private GitHub Actions is the preferred synthetic QA runner, conditional on verified included minutes and blocked overages. No new service, credentials or execution was activated.
+
+## 2026-12-31 | Book Reviews managed QA workflow staging
+
+Private QA branch b6f2462 stages the synthetic-only manual Actions workflow, pinned local model setup, preflight, three-genre benchmark and supervised Elite harness. No workflow was dispatched.
