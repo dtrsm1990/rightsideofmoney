@@ -73,3 +73,7 @@ Do not route Book Reviews to the live paid publishing editor. The isolated publi
 ## 2026-12-30 | Book Reviews native QA host assessment
 
 Use the Mac as a candidate native Terminal host after a no-secret connectivity check. Keep model inference local to loopback using a no-cost quantized model and the existing JSON evaluator contract. Reuse verified synthetic accounts through native secret handling. Avoid changes to the Work sandbox, production, keys and notification settings.
+
+## 2026-12-31 | Book Reviews execution dependency follow-up
+
+Reuse existing verified synthetic accounts after native sign-in. Keep any worker key and user sessions in native secret storage and retain local-only model inference. Keep application code and report design frozen.
