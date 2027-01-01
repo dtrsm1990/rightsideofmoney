@@ -701,3 +701,7 @@ The final-PDF gate is installed in isolated QA. Private candidate 903b4d7 preser
 ## 2026-12-30 | Book Reviews native QA host assessment
 
 Host review identified an Apple M5 MacBook Air with 16 GB unified memory, macOS 26.5.1 and 213 GiB available. Hardware is a candidate for local evaluation. The managed Work runner has no proven QA data-plane connectivity or installed evaluator. Website 2367245 and private engine 903b4d7 remain the functional checkpoints.
+
+## 2026-12-31 | Book Reviews execution dependency follow-up
+
+The Apple M5 Mac remains the candidate native QA host. No Ollama installation, local weights or injected review credentials were found in the checked locations. Application checkpoints remain 2367245 and 903b4d7.
