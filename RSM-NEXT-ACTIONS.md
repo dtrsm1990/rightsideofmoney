@@ -160,3 +160,7 @@ Run one secret-free native Terminal Auth, REST and Storage probe. Install the ap
 ## 2026-12-31 | Book Reviews execution dependency follow-up
 
 Use native macOS Terminal for the credential-free Auth, REST and Storage probe. If reachable, install the local-only 7B evaluator and run the JSON bridge and lease benchmark, then bind three distinct existing QA users and the existing worker credential. Run the three-genre model checks and one authenticated Elite acceptance after preflight. Leave flags off until then.
+
+## 2026-12-31 | Book Reviews managed execution assessment
+
+Verify GitHub Actions usage and zero-overage controls, then authorize a synthetic-only private workflow that does not trigger production. Prove authenticated QA connectivity and benchmark offline inference under the existing lease. If standard compute fails, seek approval for capped managed compute. Preserve separate production and external AI authorization.
