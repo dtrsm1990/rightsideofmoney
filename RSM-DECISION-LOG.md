@@ -81,3 +81,7 @@ Reuse existing verified synthetic accounts after native sign-in. Keep any worker
 ## 2026-12-31 | Book Reviews managed execution assessment
 
 Keep Auth, REST, private Storage and version gates in Supabase. Run synthetic QA on a private managed runner, with local model inference in that runner where benchmarked. Keep live paid publishing AI separate. Do not use the personal Mac as a processing server.
+
+## 2026-12-31 | Book Reviews managed QA workflow staging
+
+Require verified included Actions compute and blocked overages before dispatch. Restrict execution to the private QA branch and existing allowlisted synthetic identities. Leave default-branch workflow registration and any supervised QA activation for separate authorization.
