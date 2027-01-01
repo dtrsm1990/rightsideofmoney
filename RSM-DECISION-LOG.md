@@ -77,3 +77,7 @@ Use the Mac as a candidate native Terminal host after a no-secret connectivity c
 ## 2026-12-31 | Book Reviews execution dependency follow-up
 
 Reuse existing verified synthetic accounts after native sign-in. Keep any worker key and user sessions in native secret storage and retain local-only model inference. Keep application code and report design frozen.
+
+## 2026-12-31 | Book Reviews managed execution assessment
+
+Keep Auth, REST, private Storage and version gates in Supabase. Run synthetic QA on a private managed runner, with local model inference in that runner where benchmarked. Keep live paid publishing AI separate. Do not use the personal Mac as a processing server.
