@@ -159,3 +159,7 @@ Read-only checks confirmed QA project healthy with all four switches off, privat
 ## 2026-12-31 | Book Reviews managed QA workflow staging
 
 Workflow YAML and Bash syntax, minimum permissions, timeout, branch and spend guards, Python compilation and mocked preflight with mismatched identity denial passed. Account billing was unavailable. Auth, REST, Storage, inference benchmarks and Elite acceptance were not run remotely.
+
+## 2026-12-31 | Book Reviews managed QA registration
+
+GitHub readback confirmed active workflow registration and a one-file commit. Isolated Supabase management readback confirmed release controls ready and all four QA switches off. A mocked Command Center navigation test passed across Publishing, Course Enrollments, Book Reviews and back, with one shared admin initialization. No authenticated runner, model benchmark, Elite workflow or browser acceptance executed.
