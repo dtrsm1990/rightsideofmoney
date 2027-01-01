@@ -172,3 +172,7 @@ GitHub owner verifies at least 60 included minutes and hard Actions overage bloc
 ## 2026-12-31 | Book Reviews managed QA registration
 
 A signed-in private repository administrator or authorized secrets custodian must provision the existing synthetic Auth roles and worker key in Actions secrets, with the allowlisted identities and approved Ollama/model pins as variables. The connected tools do not support secret administration or workflow dispatch, and the in-app GitHub session was signed out. Then run preflight on the existing QA branch, benchmark all three genres and complete supervised Elite and authenticated browser navigation before separate production release approval.
+
+## 2027-01-01 | Book Reviews execution check
+
+The remaining handoff is secure Actions provisioning by the repository administrator or secrets custodian with access to the existing isolated QA credentials. The connected tools expose neither secret administration nor dispatch.
