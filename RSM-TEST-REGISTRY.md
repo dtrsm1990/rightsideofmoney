@@ -147,3 +147,7 @@ QA REST connectivity from this runner timed out; Database Management readback co
 ## 2026-12-30 | Book Reviews native QA host assessment
 
 Verified Mac hardware, available disk, and absence of Ollama in checked install locations. QA management readback confirmed five verified synthetic account candidates, release controls ready and four switches off. Native browser probe could not complete. No model throughput, native Terminal connectivity, authenticated QA or editorial acceptance result was established.
+
+## 2026-12-31 | Book Reviews execution dependency follow-up
+
+Read-only QA role mapping found two verified synthetic administrator candidates and three verified non-administrator candidates. This establishes an available role pool. Native network reachability, successful sign-in, model inference and Elite acceptance were not tested in this session.
