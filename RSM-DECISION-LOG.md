@@ -89,3 +89,7 @@ Require verified included Actions compute and blocked overages before dispatch. 
 ## 2026-12-31 | Book Reviews managed QA registration
 
 Administrator attested to the included allowance and zero-dollar blocked Actions overage. Use only the isolated QA credentials and approved model pins through GitHub Actions configuration. Keep customer and publishing activation separate.
+
+## 2027-01-01 | Book Reviews execution check
+
+The administrator's execution authorization is recorded. Keep secret provisioning in the private repository's Actions settings and require separate production release approval.
