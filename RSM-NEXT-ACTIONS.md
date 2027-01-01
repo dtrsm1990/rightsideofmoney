@@ -156,3 +156,7 @@ Assign a trusted QA host with network access to the isolated project's Auth, RES
 ## 2026-12-30 | Book Reviews native QA host assessment
 
 Run one secret-free native Terminal Auth, REST and Storage probe. Install the approved local-only model runtime and validate its JSON adapter and performance against the existing 180-second inference timeout and 15-minute worker lease. Retrieve existing authorized QA credentials through the administrator's native secret store and verify identities. After preflight, complete the three-genre model and authenticated Elite runs. Keep QA switches off between runs.
+
+## 2026-12-31 | Book Reviews execution dependency follow-up
+
+Use native macOS Terminal for the credential-free Auth, REST and Storage probe. If reachable, install the local-only 7B evaluator and run the JSON bridge and lease benchmark, then bind three distinct existing QA users and the existing worker credential. Run the three-genre model checks and one authenticated Elite acceptance after preflight. Leave flags off until then.
