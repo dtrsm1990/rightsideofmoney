@@ -85,3 +85,7 @@ Keep Auth, REST, private Storage and version gates in Supabase. Run synthetic QA
 ## 2026-12-31 | Book Reviews managed QA workflow staging
 
 Require verified included Actions compute and blocked overages before dispatch. Restrict execution to the private QA branch and existing allowlisted synthetic identities. Leave default-branch workflow registration and any supervised QA activation for separate authorization.
+
+## 2026-12-31 | Book Reviews managed QA registration
+
+Administrator attested to the included allowance and zero-dollar blocked Actions overage. Use only the isolated QA credentials and approved model pins through GitHub Actions configuration. Keep customer and publishing activation separate.
