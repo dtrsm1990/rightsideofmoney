@@ -164,3 +164,7 @@ Use native macOS Terminal for the credential-free Auth, REST and Storage probe. 
 ## 2026-12-31 | Book Reviews managed execution assessment
 
 Verify GitHub Actions usage and zero-overage controls, then authorize a synthetic-only private workflow that does not trigger production. Prove authenticated QA connectivity and benchmark offline inference under the existing lease. If standard compute fails, seek approval for capped managed compute. Preserve separate production and external AI authorization.
+
+## 2026-12-31 | Book Reviews managed QA workflow staging
+
+GitHub owner verifies at least 60 included minutes and hard Actions overage blocking in Billing & licensing. Obtain approval for default-branch manual workflow registration, provision existing QA credentials as private Actions secrets and pin approved runtime digests. Run preflight and offline benchmark with QA switches off before supervised Elite, then verify switches disabled.
