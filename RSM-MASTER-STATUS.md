@@ -705,3 +705,7 @@ Host review identified an Apple M5 MacBook Air with 16 GB unified memory, macOS 
 ## 2026-12-31 | Book Reviews execution dependency follow-up
 
 The Apple M5 Mac remains the candidate native QA host. No Ollama installation, local weights or injected review credentials were found in the checked locations. Application checkpoints remain 2367245 and 903b4d7.
+
+## 2026-12-31 | Book Reviews managed execution assessment
+
+Managed execution assessment completed. Isolated Supabase remains healthy with all QA switches off. Private GitHub Actions is the preferred synthetic QA runner, conditional on verified included minutes and blocked overages. No new service, credentials or execution was activated.
