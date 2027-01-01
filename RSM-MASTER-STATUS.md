@@ -713,3 +713,7 @@ Managed execution assessment completed. Isolated Supabase remains healthy with a
 ## 2026-12-31 | Book Reviews managed QA workflow staging
 
 Private QA branch b6f2462 stages the synthetic-only manual Actions workflow, pinned local model setup, preflight, three-genre benchmark and supervised Elite harness. No workflow was dispatched.
+
+## 2026-12-31 | Book Reviews managed QA registration
+
+GitHub registered the manual synthetic workflow on private main at f8d3118 (workflow 476335086 active). Website QA remains the acceptance candidate. The authorized addition was limited to one workflow file; supporting code is already present on QA branch b6f2462. No dispatch occurred.
