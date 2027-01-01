@@ -168,3 +168,7 @@ Verify GitHub Actions usage and zero-overage controls, then authorize a syntheti
 ## 2026-12-31 | Book Reviews managed QA workflow staging
 
 GitHub owner verifies at least 60 included minutes and hard Actions overage blocking in Billing & licensing. Obtain approval for default-branch manual workflow registration, provision existing QA credentials as private Actions secrets and pin approved runtime digests. Run preflight and offline benchmark with QA switches off before supervised Elite, then verify switches disabled.
+
+## 2026-12-31 | Book Reviews managed QA registration
+
+A signed-in private repository administrator or authorized secrets custodian must provision the existing synthetic Auth roles and worker key in Actions secrets, with the allowlisted identities and approved Ollama/model pins as variables. The connected tools do not support secret administration or workflow dispatch, and the in-app GitHub session was signed out. Then run preflight on the existing QA branch, benchmark all three genres and complete supervised Elite and authenticated browser navigation before separate production release approval.
