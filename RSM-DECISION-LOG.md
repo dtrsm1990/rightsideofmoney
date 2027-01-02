@@ -105,3 +105,7 @@ Use only an existing server credential from isolated QA, stored under RSM_REVIEW
 ## 2027-01-01 | Book Reviews hosted benchmark results
 
 Accept hosted authentication, REST and Storage verification as the completed prerequisite. Retain the approved evaluator, runner constraints and production gates. Treat inability to meet the local inference deadline as a benchmark failure.
+
+## 2027-01-01 | Book Reviews measured evaluator diagnostics
+
+Do not rerun the three-genre benchmark on unchanged CPU capacity. Keep the approved image/model digest pins and acceptance controls. Consider a private, on-demand GPU proof only after separate authorization. A Modal T4 with one physical CPU core and 8 GiB is the lowest priced GPU configuration examined, at approximately $0.163 per 15 billable minutes before extras.
