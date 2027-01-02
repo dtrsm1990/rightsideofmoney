@@ -183,3 +183,7 @@ Run 53257687611 passed isolated fresh sessions for all roles, REST and private S
 ## 2027-01-01 | Book Reviews measured evaluator diagnostics
 
 Run 53259384006 loaded in 10.61 s and a warm small generation request timed out. Follow-up 53259992404 loaded in 16.64 s; tiny prompt 41 tokens in 7.03 s and 7 generated tokens in 1.51 s. Warm rubric prompt 850 tokens in 153.92 s with 8 generated tokens in 2.05 s. The 2,369-word representative batch (54 windows, 17,240 JSON bytes) timed out at 170.1 s. Early container peak 5,902 MiB. Three fixture source layouts require nine batches each. The scoped rubric source test passed for all three genres; no hosted full rerun.
+
+## 2027-01-01 | Book Reviews GPU-independent acceptance and T4 proposal
+
+Hosted run 53265281249 passed genuine isolated QA admin browser navigation and unauthorized admin, delivery and private PDF denials. An administrator request for a nonexistent order stopped with HTTP 500, leaving clean error handling open. Rolled-back SQL fixture verified owner-only exact approved PDF pair and copy metadata, with stale and unrelated access denied. No AI inference or actual PDF upload/download was performed.
