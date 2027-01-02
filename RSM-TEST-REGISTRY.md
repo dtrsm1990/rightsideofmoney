@@ -191,3 +191,7 @@ Hosted run 53265281249 passed genuine isolated QA admin browser navigation and u
 ## 2027-01-01 | Book Reviews controlled GPU authorization and missing-order fix
 
 Isolated migration and rollback test confirmed PT404 with a generic response. Hosted run 53266572185 passed exact HTTP 404 with no order identifier or internal detail, unauthorized admin/delivery/private PDF denials, and authenticated three-portal navigation. Modal dashboard redirected to sign-in. No GPU resource, model run, editorial output, or Modal usage was created.
+
+## 2027-01-01 | Book Reviews card-free GPU eligibility
+
+Read-only documentation review found Modal Starter includes $30 monthly compute but GPU use requires a valid payment method and adding a card triggers a refundable $0.50 verification. The docs describe net and gross budget controls; exact minimum thresholds on a new Starter workspace were not verified. Lightning documents card-free signup credits and registry-image batch jobs. No account or compute was provisioned.
