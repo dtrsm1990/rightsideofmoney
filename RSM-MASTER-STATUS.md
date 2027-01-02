@@ -741,3 +741,7 @@ Hosted CPU diagnostics identify prompt processing as the performance blocker. QA
 ## 2027-01-01 | Book Reviews GPU-independent acceptance and T4 proposal
 
 Authenticated GPU-independent Chromium acceptance passed across Publishing, Course Enrollments and Book Reviews at private QA checkpoint ada7ae5. All GPU and production release gates remain pending.
+
+## 2027-01-01 | Book Reviews controlled GPU authorization and missing-order fix
+
+Missing-order response fixed in isolated QA at private candidate 3b4ee46. GPU pilot authorization is conditional and provisioning is blocked on authenticated Modal account billing verification.
