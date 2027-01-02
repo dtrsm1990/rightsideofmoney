@@ -171,3 +171,7 @@ GitHub reported no workflow runs associated with either registered checkpoint. N
 ## 2027-01-01 | Book Reviews ephemeral hosted sessions
 
 Passed workflow syntax and mocked fresh Auth issuance and role mismatch checks. Verified the published model manifest fingerprint and QA settings, with all switches off. GitHub browser dispatch access required authentication. No hosted model, Elite acceptance or authenticated navigation result.
+
+## 2027-01-01 | Book Reviews hosted preflight results
+
+Run 53256560689 started hosted compute but failed preflight. Diagnostic run 53256663765 received HTTP 403 on Auth Admin user lookup. After header compatibility was added, run 53256777087 rejected the configured credential at worker-key-configuration before an Auth request. No benchmark, model evaluation, or authenticated Elite acceptance ran.
