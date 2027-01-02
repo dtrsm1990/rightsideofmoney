@@ -733,3 +733,7 @@ GitHub hosted QA ran on the isolated branch. Latest QA checkpoint c2858d5 accept
 ## 2027-01-01 | Book Reviews hosted benchmark results
 
 Hosted preflight passed on the isolated branch. The pinned evaluator loaded, but inference timed out on the standard runner after a bounded retry. QA checkpoint 72d45bf records safe stage diagnostics. Elite and authenticated portal acceptance remain pending.
+
+## 2027-01-01 | Book Reviews measured evaluator diagnostics
+
+Hosted CPU diagnostics identify prompt processing as the performance blocker. QA branch d751987 removes inapplicable genre columns from prompt transport while retaining manuscript input, matching rubric text, scoring, evidence and approval rules. Release gates remain open items.
