@@ -195,3 +195,7 @@ Isolated migration and rollback test confirmed PT404 with a generic response. Ho
 ## 2027-01-01 | Book Reviews card-free GPU eligibility
 
 Read-only documentation review found Modal Starter includes $30 monthly compute but GPU use requires a valid payment method and adding a card triggers a refundable $0.50 verification. The docs describe net and gross budget controls; exact minimum thresholds on a new Starter workspace were not verified. Lightning documents card-free signup credits and registry-image batch jobs. No account or compute was provisioned.
+
+## 2027-01-01 | Lightning AI and Modal eligibility comparison
+
+Read-only vendor documentation review. Lightning documents eligible promotional credits, T4 listings, private registry batch jobs, and shutdown when the command exits. The Free tier does not document a hard pilot budget and hosted capacity, image pin acceptance and 45-minute shutdown were not tested. Modal GPU requires a payment method. No pilot ran.
