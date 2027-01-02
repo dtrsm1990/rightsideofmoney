@@ -753,3 +753,7 @@ Modal Starter does not meet the card-free GPU requirement. Lightning AI Free is 
 ## 2027-01-01 | Lightning AI and Modal eligibility comparison
 
 Lightning Free does not qualify for the controlled GPU pilot: documented teamspace spending controls require Teams or Enterprise, and account-level exact zero-net and one-dollar gross controls were not verified. Modal remains disqualified under the no-card requirement.
+
+## 2027-01-02 | Modal Starter configuration handoff
+
+Owner reports creating a Modal account. The in-app session is signed out, so the actual plan, credit balance, and available billing thresholds remain unverified. Private QA setup runbook staged at 581a742.
