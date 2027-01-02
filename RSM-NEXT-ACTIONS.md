@@ -192,3 +192,7 @@ Resolve the pinned evaluator performance blocker before retrying the three genre
 ## 2027-01-01 | Book Reviews measured evaluator diagnostics
 
 Use a separately approved accelerator for a capped synthetic probe using the same digest pins. Only proceed to a three-genre benchmark if the probe supports the existing latency and lease limits. Then complete independent editorial review, authenticated Elite and three-portal navigation, security and final delivery checks. Leave QA switches disabled pending supervised acceptance.
+
+## 2027-01-01 | Book Reviews GPU-independent acceptance and T4 proposal
+
+If separately approved, verify Modal credit balance and hard billing caps, then run a bounded same-digest T4 pilot for three independent genres. Enforce per-call under 170 seconds and per-genre under 720 seconds, source coverage, accurate evidence, scoring and human editorial quality before Elite delivery. Positive PDF delivery and missing-order error handling remain open. Production release is separate.
