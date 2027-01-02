@@ -757,3 +757,7 @@ Lightning Free does not qualify for the controlled GPU pilot: documented teamspa
 ## 2027-01-02 | Modal Starter configuration handoff
 
 Owner reports creating a Modal account. The in-app session is signed out, so the actual plan, credit balance, and available billing thresholds remain unverified. Private QA setup runbook staged at 581a742.
+
+## 2027-01-02 | Modal one-shot pilot authorization
+
+Owner reports a Modal Starter account with a card on file and authorizes a conditional one-shot pilot with $5 total initial exposure. Workspace billing remains inaccessible from the current signed-out session. No compute provisioned.
