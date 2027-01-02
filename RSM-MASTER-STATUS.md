@@ -745,3 +745,7 @@ Authenticated GPU-independent Chromium acceptance passed across Publishing, Cour
 ## 2027-01-01 | Book Reviews controlled GPU authorization and missing-order fix
 
 Missing-order response fixed in isolated QA at private candidate 3b4ee46. GPU pilot authorization is conditional and provisioning is blocked on authenticated Modal account billing verification.
+
+## 2027-01-01 | Book Reviews card-free GPU eligibility
+
+Modal Starter does not meet the card-free GPU requirement. Lightning AI Free is a candidate for an isolated one-shot pinned-image job, pending credit and spending-control verification.
