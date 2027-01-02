@@ -133,3 +133,7 @@ The proposed $5 initial exposure is pending approval. Retain the original $0 net
 ## 2027-01-02 | Modal one-shot pilot authorization
 
 Record the $5 combined initial ceiling including card verification. Keep stricter existing $0 net and $1 gross pilot controls unless separately changed. Verify applicable credits, caps and independent 45-minute shutdown before compute. No paid plan, recurring deployment, Elite activation or production release is authorized.
+
+## January 2, 2027 synthetic GPU QA checkpoint
+
+Keep the single synthetic GPU pilot subject to a $1 gross usage cap, $0 net spend, and a 45-minute ceiling including startup and shutdown. Use ephemeral storage and no persistent volumes. Preserve the approved evaluator and pinned digests.
