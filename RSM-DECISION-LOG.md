@@ -113,3 +113,7 @@ Do not rerun the three-genre benchmark on unchanged CPU capacity. Keep the appro
 ## 2027-01-01 | Book Reviews GPU-independent acceptance and T4 proposal
 
 Keep current CPU evaluator benchmarks stopped. Proposed Modal pilot is synthetic-only with exact Ollama and model pins, one ephemeral T4, one physical CPU core, 8 GiB RAM, no Supabase credentials, verified $0 net spend protection and a $1 gross usage cap. No account change, purchase or activation was made.
+
+## 2027-01-01 | Book Reviews controlled GPU authorization and missing-order fix
+
+Proceed with one synthetic-only T4 pilot only after verifying sufficient credits, enforceable $0 net and $1 gross limits, automatic forty-five-minute shutdown, and no additional storage, subscription or infrastructure charges. Keep Elite and production outside this authorization.
