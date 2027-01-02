@@ -129,3 +129,7 @@ Keep the GPU pilot unprovisioned. Lightning's private image batch jobs and Modal
 ## 2027-01-02 | Modal Starter configuration handoff
 
 The proposed $5 initial exposure is pending approval. Retain the original $0 net spend and $1 gross usage limits and the 45-minute independent cancellation requirement. Do not enter a card, create a paid plan, or provision compute while authorization or control verification is outstanding.
+
+## 2027-01-02 | Modal one-shot pilot authorization
+
+Record the $5 combined initial ceiling including card verification. Keep stricter existing $0 net and $1 gross pilot controls unless separately changed. Verify applicable credits, caps and independent 45-minute shutdown before compute. No paid plan, recurring deployment, Elite activation or production release is authorized.
