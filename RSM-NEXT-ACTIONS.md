@@ -188,3 +188,7 @@ Replace only the private repository Actions secret RSM_REVIEW_QA_SERVICE_ROLE_KE
 ## 2027-01-01 | Book Reviews hosted benchmark results
 
 Resolve the pinned evaluator performance blocker before retrying the three genres. The standard hosted runner could not complete a model call within the configured deadline. Any larger runner or alternate evaluator requires approval consistent with the no-additional-charges rule. QA switches remain off; keep Elite and browser acceptance gated.
+
+## 2027-01-01 | Book Reviews measured evaluator diagnostics
+
+Use a separately approved accelerator for a capped synthetic probe using the same digest pins. Only proceed to a three-genre benchmark if the probe supports the existing latency and lease limits. Then complete independent editorial review, authenticated Elite and three-portal navigation, security and final delivery checks. Leave QA switches disabled pending supervised acceptance.
