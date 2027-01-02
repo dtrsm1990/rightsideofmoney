@@ -721,3 +721,7 @@ GitHub registered the manual synthetic workflow on private main at f8d3118 (work
 ## 2027-01-01 | Book Reviews execution check
 
 Managed workflow remains registered at f8d3118 with supporting QA code at b6f2462. No new execution checkpoint.
+
+## 2027-01-01 | Book Reviews ephemeral hosted sessions
+
+QA checkpoint bb2e0ac and registration f224b77 support ephemeral synthetic sessions and pinned offline evaluation.
