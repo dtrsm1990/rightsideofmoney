@@ -101,3 +101,7 @@ Use the existing isolated service and publishable credentials with the ordered s
 ## 2027-01-01 | Book Reviews hosted preflight results
 
 Use only an existing server credential from isolated QA, stored under RSM_REVIEW_QA_SERVICE_ROLE_KEY. Current configured value did not qualify. Keep production credentials and QA activation out of the remediation.
+
+## 2027-01-01 | Book Reviews hosted benchmark results
+
+Accept hosted authentication, REST and Storage verification as the completed prerequisite. Retain the approved evaluator, runner constraints and production gates. Treat inability to meet the local inference deadline as a benchmark failure.
