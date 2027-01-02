@@ -121,3 +121,7 @@ Proceed with one synthetic-only T4 pilot only after verifying sufficient credits
 ## 2027-01-01 | Book Reviews card-free GPU eligibility
 
 Do not proceed with Modal under the present no-card requirement. Consider Lightning batch compute only after separate authorization and verification of credit-only GPU access, the zero-charge and gross cap controls, exact digest execution and automatic shutdown.
+
+## 2027-01-01 | Lightning AI and Modal eligibility comparison
+
+Keep the GPU pilot unprovisioned. Lightning's private image batch jobs and Modal's ephemeral GPU functions remain technical options for separately approved commercial evaluation. Retain exact pins, private execution, hard budget constraints, and separate production authorization.
