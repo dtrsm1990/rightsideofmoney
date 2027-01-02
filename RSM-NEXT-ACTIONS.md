@@ -176,3 +176,7 @@ A signed-in private repository administrator or authorized secrets custodian mus
 ## 2027-01-01 | Book Reviews execution check
 
 The remaining handoff is secure Actions provisioning by the repository administrator or secrets custodian with access to the existing isolated QA credentials. The connected tools expose neither secret administration nor dispatch.
+
+## 2027-01-01 | Book Reviews ephemeral hosted sessions
+
+Restore authorized private GitHub dispatch access and run QA preflight on the QA branch. After it passes, benchmark the pinned offline model and complete the supervised Elite workflow and authenticated portal validation.
