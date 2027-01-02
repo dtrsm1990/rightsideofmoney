@@ -749,3 +749,7 @@ Missing-order response fixed in isolated QA at private candidate 3b4ee46. GPU pi
 ## 2027-01-01 | Book Reviews card-free GPU eligibility
 
 Modal Starter does not meet the card-free GPU requirement. Lightning AI Free is a candidate for an isolated one-shot pinned-image job, pending credit and spending-control verification.
+
+## 2027-01-01 | Lightning AI and Modal eligibility comparison
+
+Lightning Free does not qualify for the controlled GPU pilot: documented teamspace spending controls require Teams or Enterprise, and account-level exact zero-net and one-dollar gross controls were not verified. Modal remains disqualified under the no-card requirement.
