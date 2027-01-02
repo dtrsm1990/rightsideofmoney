@@ -167,3 +167,7 @@ GitHub readback confirmed active workflow registration and a one-file commit. Is
 ## 2027-01-01 | Book Reviews execution check
 
 GitHub reported no workflow runs associated with either registered checkpoint. No authenticated acceptance, benchmark, or customer workflow evidence was added.
+
+## 2027-01-01 | Book Reviews ephemeral hosted sessions
+
+Passed workflow syntax and mocked fresh Auth issuance and role mismatch checks. Verified the published model manifest fingerprint and QA settings, with all switches off. GitHub browser dispatch access required authentication. No hosted model, Elite acceptance or authenticated navigation result.
