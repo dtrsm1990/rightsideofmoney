@@ -180,3 +180,7 @@ The remaining handoff is secure Actions provisioning by the repository administr
 ## 2027-01-01 | Book Reviews ephemeral hosted sessions
 
 Restore authorized private GitHub dispatch access and run QA preflight on the QA branch. After it passes, benchmark the pinned offline model and complete the supervised Elite workflow and authenticated portal validation.
+
+## 2027-01-01 | Book Reviews hosted preflight results
+
+Replace only the private repository Actions secret RSM_REVIEW_QA_SERVICE_ROLE_KEY with the existing isolated Supabase server secret or isolated legacy service_role JWT. Resume preflight on the QA branch, then continue gated acceptance. No Terminal or expiring user JWT secrets are needed.
