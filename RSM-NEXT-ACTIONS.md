@@ -208,3 +208,7 @@ If authorized, verify a card-free Lightning Starter balance, T4 job eligibility,
 ## 2027-01-01 | Lightning AI and Modal eligibility comparison
 
 Decide whether to retain current hard no-card and budget gates or separately authorize assessment of another provider or a commercial plan. Do not register, provision or enter payment details for either current candidate under the present pilot conditions. Preserve the outstanding three-genre and Elite gates.
+
+## 2027-01-02 | Modal Starter configuration handoff
+
+After owner signs in to the existing Modal workspace, verify plan, remaining compute credits, exact workspace caps, and charge exclusions. Confirm the $5 proposed ceiling and the refundable card verification with the owner before payment entry. Use the private one-shot setup runbook and leave compute blocked until all gates pass.
