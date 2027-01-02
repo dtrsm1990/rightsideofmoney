@@ -212,3 +212,7 @@ Decide whether to retain current hard no-card and budget gates or separately aut
 ## 2027-01-02 | Modal Starter configuration handoff
 
 After owner signs in to the existing Modal workspace, verify plan, remaining compute credits, exact workspace caps, and charge exclusions. Confirm the $5 proposed ceiling and the refundable card verification with the owner before payment entry. Use the private one-shot setup runbook and leave compute blocked until all gates pass.
+
+## 2027-01-02 | Modal one-shot pilot authorization
+
+Obtain workspace billing readback from the account owner, limited to plan, available credits, card verification amount and workspace gross/net controls. Continue through the private Starter runbook only once these controls and automatic shutdown can be verified. Keep production and customer switches disabled.
