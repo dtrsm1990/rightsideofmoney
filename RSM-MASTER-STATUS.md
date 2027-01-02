@@ -737,3 +737,7 @@ Hosted preflight passed on the isolated branch. The pinned evaluator loaded, but
 ## 2027-01-01 | Book Reviews measured evaluator diagnostics
 
 Hosted CPU diagnostics identify prompt processing as the performance blocker. QA branch d751987 removes inapplicable genre columns from prompt transport while retaining manuscript input, matching rubric text, scoring, evidence and approval rules. Release gates remain open items.
+
+## 2027-01-01 | Book Reviews GPU-independent acceptance and T4 proposal
+
+Authenticated GPU-independent Chromium acceptance passed across Publishing, Course Enrollments and Book Reviews at private QA checkpoint ada7ae5. All GPU and production release gates remain pending.
