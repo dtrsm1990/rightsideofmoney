@@ -204,3 +204,7 @@ Restore authorized Modal workspace access and verify the credits, caps and charg
 ## 2027-01-01 | Book Reviews card-free GPU eligibility
 
 If authorized, verify a card-free Lightning Starter balance, T4 job eligibility, exact container and model pins, enforceable $0 net and $1 gross caps, and automatic shutdown. Fail closed if any requirement cannot be confirmed. No change to manual approval or production release gates.
+
+## 2027-01-01 | Lightning AI and Modal eligibility comparison
+
+Decide whether to retain current hard no-card and budget gates or separately authorize assessment of another provider or a commercial plan. Do not register, provision or enter payment details for either current candidate under the present pilot conditions. Preserve the outstanding three-genre and Elite gates.
