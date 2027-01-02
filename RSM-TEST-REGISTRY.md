@@ -187,3 +187,7 @@ Run 53259384006 loaded in 10.61 s and a warm small generation request timed out.
 ## 2027-01-01 | Book Reviews GPU-independent acceptance and T4 proposal
 
 Hosted run 53265281249 passed genuine isolated QA admin browser navigation and unauthorized admin, delivery and private PDF denials. An administrator request for a nonexistent order stopped with HTTP 500, leaving clean error handling open. Rolled-back SQL fixture verified owner-only exact approved PDF pair and copy metadata, with stale and unrelated access denied. No AI inference or actual PDF upload/download was performed.
+
+## 2027-01-01 | Book Reviews controlled GPU authorization and missing-order fix
+
+Isolated migration and rollback test confirmed PT404 with a generic response. Hosted run 53266572185 passed exact HTTP 404 with no order identifier or internal detail, unauthorized admin/delivery/private PDF denials, and authenticated three-portal navigation. Modal dashboard redirected to sign-in. No GPU resource, model run, editorial output, or Modal usage was created.
