@@ -199,3 +199,7 @@ Read-only documentation review found Modal Starter includes $30 monthly compute 
 ## 2027-01-01 | Lightning AI and Modal eligibility comparison
 
 Read-only vendor documentation review. Lightning documents eligible promotional credits, T4 listings, private registry batch jobs, and shutdown when the command exits. The Free tier does not document a hard pilot budget and hosted capacity, image pin acceptance and 45-minute shutdown were not tested. Modal GPU requires a payment method. No pilot ran.
+
+## 2027-01-02 | Modal Starter configuration handoff
+
+Public Starter documentation confirms the advertised $30 monthly compute allocation, refundable $0.50 card verification and workspace budget plus net spend limit concepts. Starter environment budgets and Starter OIDC are unavailable per plan documentation. Browser redirected to Modal sign-in. No account billing settings, credentials or runtime controls were changed.
