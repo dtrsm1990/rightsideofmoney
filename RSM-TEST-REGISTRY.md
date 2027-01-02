@@ -179,3 +179,7 @@ Run 53256560689 started hosted compute but failed preflight. Diagnostic run 5325
 ## 2027-01-01 | Book Reviews hosted benchmark results
 
 Run 53257687611 passed isolated fresh sessions for all roles, REST and private Storage. Run 53257733900 verified the pinned runtime/model but failed in the evaluator subprocess. Diagnostic run 53258259705 reverified preflight and the digest, timed out during model inference with the 170-second request cap, and successfully shut down the container. Neither run produced a genre or memory result. Elite was skipped.
+
+## 2027-01-01 | Book Reviews measured evaluator diagnostics
+
+Run 53259384006 loaded in 10.61 s and a warm small generation request timed out. Follow-up 53259992404 loaded in 16.64 s; tiny prompt 41 tokens in 7.03 s and 7 generated tokens in 1.51 s. Warm rubric prompt 850 tokens in 153.92 s with 8 generated tokens in 2.05 s. The 2,369-word representative batch (54 windows, 17,240 JSON bytes) timed out at 170.1 s. Early container peak 5,902 MiB. Three fixture source layouts require nine batches each. The scoped rubric source test passed for all three genres; no hosted full rerun.
