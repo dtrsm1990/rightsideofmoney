@@ -725,3 +725,7 @@ Managed workflow remains registered at f8d3118 with supporting QA code at b6f246
 ## 2027-01-01 | Book Reviews ephemeral hosted sessions
 
 QA checkpoint bb2e0ac and registration f224b77 support ephemeral synthetic sessions and pinned offline evaluation.
+
+## 2027-01-01 | Book Reviews hosted preflight results
+
+GitHub hosted QA ran on the isolated branch. Latest QA checkpoint c2858d5 accepts either the isolated legacy service-role JWT or a Supabase server secret and keeps the service credential out of logs. Acceptance is blocked at worker-key validation.
