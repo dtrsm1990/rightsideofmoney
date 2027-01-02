@@ -93,3 +93,7 @@ Administrator attested to the included allowance and zero-dollar blocked Actions
 ## 2027-01-01 | Book Reviews execution check
 
 The administrator's execution authorization is recorded. Keep secret provisioning in the private repository's Actions settings and require separate production release approval.
+
+## 2027-01-01 | Book Reviews ephemeral hosted sessions
+
+Use the existing isolated service and publishable credentials with the ordered synthetic allowlist. Generate and redeem one-use Auth links in the runner without email, stored JWTs or credential output. Pin the official Linux image and model manifest.
