@@ -117,3 +117,7 @@ Keep current CPU evaluator benchmarks stopped. Proposed Modal pilot is synthetic
 ## 2027-01-01 | Book Reviews controlled GPU authorization and missing-order fix
 
 Proceed with one synthetic-only T4 pilot only after verifying sufficient credits, enforceable $0 net and $1 gross limits, automatic forty-five-minute shutdown, and no additional storage, subscription or infrastructure charges. Keep Elite and production outside this authorization.
+
+## 2027-01-01 | Book Reviews card-free GPU eligibility
+
+Do not proceed with Modal under the present no-card requirement. Consider Lightning batch compute only after separate authorization and verification of credit-only GPU access, the zero-charge and gross cap controls, exact digest execution and automatic shutdown.
