@@ -203,3 +203,7 @@ Read-only vendor documentation review. Lightning documents eligible promotional 
 ## 2027-01-02 | Modal Starter configuration handoff
 
 Public Starter documentation confirms the advertised $30 monthly compute allocation, refundable $0.50 card verification and workspace budget plus net spend limit concepts. Starter environment budgets and Starter OIDC are unavailable per plan documentation. Browser redirected to Modal sign-in. No account billing settings, credentials or runtime controls were changed.
+
+## 2027-01-02 | Modal one-shot pilot authorization
+
+Modal dashboard redirected to sign-in. Account credit balance, actual verification transaction and enforceable limits remain unverified. No GPU, benchmark, synthetic output, or shutdown event occurred.
