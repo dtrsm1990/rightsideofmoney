@@ -200,3 +200,7 @@ If separately approved, verify Modal credit balance and hard billing caps, then 
 ## 2027-01-01 | Book Reviews controlled GPU authorization and missing-order fix
 
 Restore authorized Modal workspace access and verify the credits, caps and charge exclusions before provisioning. If verified, execute the single pinned pilot and release synthetic outputs privately for time-limited professional review. Keep isolated QA activation off and preserve the separate Elite and production gates.
+
+## 2027-01-01 | Book Reviews card-free GPU eligibility
+
+If authorized, verify a card-free Lightning Starter balance, T4 job eligibility, exact container and model pins, enforceable $0 net and $1 gross caps, and automatic shutdown. Fail closed if any requirement cannot be confirmed. No change to manual approval or production release gates.
