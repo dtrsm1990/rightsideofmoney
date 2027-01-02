@@ -175,3 +175,7 @@ Passed workflow syntax and mocked fresh Auth issuance and role mismatch checks. 
 ## 2027-01-01 | Book Reviews hosted preflight results
 
 Run 53256560689 started hosted compute but failed preflight. Diagnostic run 53256663765 received HTTP 403 on Auth Admin user lookup. After header compatibility was added, run 53256777087 rejected the configured credential at worker-key-configuration before an Auth request. No benchmark, model evaluation, or authenticated Elite acceptance ran.
+
+## 2027-01-01 | Book Reviews hosted benchmark results
+
+Run 53257687611 passed isolated fresh sessions for all roles, REST and private Storage. Run 53257733900 verified the pinned runtime/model but failed in the evaluator subprocess. Diagnostic run 53258259705 reverified preflight and the digest, timed out during model inference with the 170-second request cap, and successfully shut down the container. Neither run produced a genre or memory result. Elite was skipped.
