@@ -184,3 +184,7 @@ Restore authorized private GitHub dispatch access and run QA preflight on the QA
 ## 2027-01-01 | Book Reviews hosted preflight results
 
 Replace only the private repository Actions secret RSM_REVIEW_QA_SERVICE_ROLE_KEY with the existing isolated Supabase server secret or isolated legacy service_role JWT. Resume preflight on the QA branch, then continue gated acceptance. No Terminal or expiring user JWT secrets are needed.
+
+## 2027-01-01 | Book Reviews hosted benchmark results
+
+Resolve the pinned evaluator performance blocker before retrying the three genres. The standard hosted runner could not complete a model call within the configured deadline. Any larger runner or alternate evaluator requires approval consistent with the no-additional-charges rule. QA switches remain off; keep Elite and browser acceptance gated.
