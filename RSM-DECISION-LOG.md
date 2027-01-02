@@ -109,3 +109,7 @@ Accept hosted authentication, REST and Storage verification as the completed pre
 ## 2027-01-01 | Book Reviews measured evaluator diagnostics
 
 Do not rerun the three-genre benchmark on unchanged CPU capacity. Keep the approved image/model digest pins and acceptance controls. Consider a private, on-demand GPU proof only after separate authorization. A Modal T4 with one physical CPU core and 8 GiB is the lowest priced GPU configuration examined, at approximately $0.163 per 15 billable minutes before extras.
+
+## 2027-01-01 | Book Reviews GPU-independent acceptance and T4 proposal
+
+Keep current CPU evaluator benchmarks stopped. Proposed Modal pilot is synthetic-only with exact Ollama and model pins, one ephemeral T4, one physical CPU core, 8 GiB RAM, no Supabase credentials, verified $0 net spend protection and a $1 gross usage cap. No account change, purchase or activation was made.
