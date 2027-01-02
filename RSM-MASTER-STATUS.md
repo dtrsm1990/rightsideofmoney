@@ -729,3 +729,7 @@ QA checkpoint bb2e0ac and registration f224b77 support ephemeral synthetic sessi
 ## 2027-01-01 | Book Reviews hosted preflight results
 
 GitHub hosted QA ran on the isolated branch. Latest QA checkpoint c2858d5 accepts either the isolated legacy service-role JWT or a Supabase server secret and keeps the service credential out of logs. Acceptance is blocked at worker-key validation.
+
+## 2027-01-01 | Book Reviews hosted benchmark results
+
+Hosted preflight passed on the isolated branch. The pinned evaluator loaded, but inference timed out on the standard runner after a bounded retry. QA checkpoint 72d45bf records safe stage diagnostics. Elite and authenticated portal acceptance remain pending.
