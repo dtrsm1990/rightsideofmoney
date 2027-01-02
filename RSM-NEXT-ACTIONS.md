@@ -196,3 +196,7 @@ Use a separately approved accelerator for a capped synthetic probe using the sam
 ## 2027-01-01 | Book Reviews GPU-independent acceptance and T4 proposal
 
 If separately approved, verify Modal credit balance and hard billing caps, then run a bounded same-digest T4 pilot for three independent genres. Enforce per-call under 170 seconds and per-genre under 720 seconds, source coverage, accurate evidence, scoring and human editorial quality before Elite delivery. Positive PDF delivery and missing-order error handling remain open. Production release is separate.
+
+## 2027-01-01 | Book Reviews controlled GPU authorization and missing-order fix
+
+Restore authorized Modal workspace access and verify the credits, caps and charge exclusions before provisioning. If verified, execute the single pinned pilot and release synthetic outputs privately for time-limited professional review. Keep isolated QA activation off and preserve the separate Elite and production gates.
